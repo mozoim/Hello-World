@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "ENG-01",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "어휘 · 문맥 추론",
+    "stem": "빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "All visitors entering the restricted research wing must present valid __________ at the security desk. For instance, a government-issued ID card or passport is universally accepted for verification.",
+    "choices": [
+      "currency",
+      "identification",
+      "luggage",
+      "warranty"
+    ],
+    "answer": 1,
+    "summaryExp": "뒤 문장의 예시(a government-issued ID card or passport)가 신분 확인용 서류를 가리키므로 ‘신분증명서(identification)’가 정답입니다.",
+    "choiceExps": [
+      "X currency(통화, 화폐): 신분증·여권과 무관합니다.",
+      "O [정답] identification(신분증, 신분 확인 서류): 보안 데스크 제시 및 뒤의 예시(신분증·여권)와 정확히 일치합니다.",
+      "X luggage(수하물): 확인 서류 예시와 맞지 않습니다.",
+      "X warranty(품질 보증서): 출입자 신분 확인 문맥과 무관합니다."
+    ],
+    "theoryBox": "2025~2026 어휘 출제기조: 난해한 암기 단어보다 ‘For instance’ 등 문맥 단서로 정확히 추론하는 실용 어휘가 주류입니다."
+  },
+  {
+    "id": "ENG-02",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 동사 구문",
+    "stem": "빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Unregulated coastal development destroys wetlands and thereby __________ migratory birds of essential nesting grounds.",
+    "choices": [
+      "cures",
+      "informs",
+      "accuses",
+      "deprives"
+    ],
+    "answer": 3,
+    "summaryExp": "‘deprive A of B(A에게서 B를 빼앗다)’ 구문입니다. 습지 파괴가 철새에게서 필수 번식지를 빼앗는다는 인과 흐름에 맞습니다.",
+    "choiceExps": [
+      "X cure A of B: ‘A의 B(병)를 치료하다’로 습지 파괴의 결과가 될 수 없습니다.",
+      "X inform A of B: ‘A에게 B를 알리다’로 문맥상 어색합니다.",
+      "X accuse A of B: ‘A를 B 혐의로 고발·비난하다’로 의미가 통하지 않습니다.",
+      "O [정답] deprive A of B: ‘A에게서 B를 박탈하다/빼앗다’로 문맥에 완벽히 맞습니다."
+    ],
+    "theoryBox": "필수 [동사 + A + of + B] 4대 구문 정리: deprive A of B(박탈), inform/remind A of B(알림/상기), accuse A of B(비난/고발), cure/relieve A of B(치유/경감)."
+  },
+  {
+    "id": "ENG-03",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 조동사 완료 수동태",
+    "stem": "빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "An internal audit revealed that several contract workers on the night shift __________ compensated properly over the past two years.",
+    "choices": [
+      "would not be",
+      "should not have",
+      "may not have been",
+      "will not be"
+    ],
+    "answer": 2,
+    "summaryExp": "‘over the past two years(지난 2년간)’는 과거부터 이어진 기간이므로 ‘조동사 + have p.p.’가 필요하며, 근로자가 보수를 ‘지급받는’ 수동 관계이므로 ‘may not have been (compensated)’가 정답입니다.",
+    "choiceExps": [
+      "X would not be: 과거 2년간의 완료된 사실을 나타낼 수 없습니다.",
+      "X should not have + compensated: 능동태가 되어 ‘근로자들이 보상하지 말았어야 했다’라는 어색한 뜻이 됩니다.",
+      "O [정답] may not have been + p.p.: 과거 사실에 대한 약한 추측(~하지 않았을지도 모른다) + 수동태(보상받다)가 모두 맞습니다.",
+      "X will not be: 미래 시제로 ‘over the past two years’와 시제 충돌이 발생합니다."
+    ],
+    "theoryBox": "공무원 어법 최빈출: [조동사 + have p.p.]는 과거 추측/유감을 나타내며, 뒤의 과거분사(compensated)와 결합할 때 주어가 행위를 ‘당하는’ 쪽이면 반드시 ‘been’을 넣어야 합니다."
+  },
+  {
+    "id": "ENG-04",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "생활영어 · 대화 추론",
+    "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A: Aren't you coming to the cafeteria for lunch?\nB: No, I'm not very hungry. I'd rather finish this novel, The Harbor Chronicle.\nA: The Harbor Chronicle? What is it about?\nB: It follows three generations of teachers in a coastal town.\nA: Sounds captivating. Who's it by?\nB: ___________________________.\nA: Oh, she wrote Winter Lanterns too, didn't she?\nB: Actually, that one was written by Hannah Park.",
+    "choices": [
+      "I borrowed it from the library",
+      "She teaches at my old school",
+      "It was published last autumn",
+      "Clara Cho is the author"
+    ],
+    "answer": 3,
+    "summaryExp": "A가 “Who's it by?(누가 쓴 책이야?)”라고 저자를 물었고, 다음 대사에서 “she wrote Winter Lanterns too”라며 다른 작품과 혼동하므로 빈칸에는 저자 이름을 알려 주는 ②가 들어가야 합니다.",
+    "choiceExps": [
+      "X 책을 빌린 출처를 말할 뿐 저자 질문에 답하지 못합니다.",
+      "X 저자 이름을 밝히지 않아 A가 ‘she’를 특정 작가로 착각하는 흐름이 자연스럽지 않습니다.",
+      "X 출간 시기를 말하여 질문(‘Who’)과 호응하지 않습니다.",
+      "O [정답] 저자 이름(Clara Cho)을 제시해 이어지는 Hannah Park과의 대조가 자연스럽게 성립합니다."
+    ],
+    "theoryBox": "생활영어 풀이 포인트: 질문 의문사(Who's it by? = Who wrote it?)와 바로 다음 턴의 대명사/대조 정보(Hannah Park)를 연결하면 정답이 즉시 보입니다."
+  },
+  {
+    "id": "ENG-05",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 웹 안내문 일치",
+    "stem": "다음 캠페인 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "GREEN CAMPUS WEEK — http://greencampus.edu\nJoin the Zero-Waste Pledge!\nEvery October, students and staff across the country work to cut single-use cups and wrappers from campus life by choosing reusable tumblers and refillable containers. Why not turn this weekly habit into a year-round practice?\nLaunched by a student coalition in Busan in 2018, the initiative has expanded nationwide to prevent landfills from overflowing with disposable items.\n\nChoose your action:\n□ Bring a personal tumbler to campus cafes\n□ Decline disposable cutlery with delivery orders\n□ Carry a reusable shopping bag\n\nI pledge to participate:\n□ for 1 day   □ for 1 week   □ for 1 month   □ permanently from today",
+    "choices": [
+      "2018년 부산의 학생 연합에서 시작된 캠페인이다.",
+      "일회용품으로 매립지가 넘치는 것을 막기 위해 전국으로 확산되었다.",
+      "참여자는 실천할 친환경 행동을 직접 선택할 수 있다.",
+      "캠페인 참여 기간은 최대 한 달까지만 선택할 수 있다."
+    ],
+    "answer": 3,
+    "summaryExp": "참여 기간 선택지에 ‘for 1 month’ 외에도 ‘permanently from today(오늘부터 계속)’가 있고 본문도 연중 실천(year-round practice)을 권하므로 ‘최대 한 달’이라는 ④는 불일치합니다.",
+    "choiceExps": [
+      "O [일치] Launched by a student coalition in Busan in 2018.",
+      "O [일치] expanded nationwide to prevent landfills from overflowing with disposable items.",
+      "O [일치] Choose your action 아래 3가지 체크박스로 선택 가능합니다.",
+      "X [정답·불일치] permanently from today 옵션이 있으므로 최대 한 달 제한은 거짓입니다."
+    ],
+    "theoryBox": "실용문(웹페이지·포스터) 일치/불일치에서는 체크박스 끝부분이나 괄호 안 단서(예: permanently, no camp the week of ~)에 오답 함정이 숨겨져 있는 경우가 매우 많습니다."
+  },
+  {
+    "id": "ENG-06",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 공문 이메일 목적",
+    "stem": "다음 이메일의 목적으로 가장 적절한 것은?",
+    "passage": "To: facilities@metroedu.go.kr\nFrom: principal@hankukhigh.edu\nDate: March 18, 2025\nSubject: Urgent Safety Issues on Campus Grounds\n\nDear Facilities Management Team,\nI am writing to bring to your attention two safety concerns reported by parents and teachers. First, the pavement along the main walkway between the gymnasium and the library has cracked severely after the winter freeze, creating tripping hazards for students. Although temporary cones were placed last month, the damage continues to spread.\nSecond, several floodlights near the rear entrance have been out of order for weeks, leaving the pathway dangerously dark during evening study dismissal. I respectfully urge your team to resurface the walkway and replace the faulty lights as soon as possible for student safety.\nSincerely,\nMinho Kang, Principal",
+    "choices": [
+      "to thank the management team for completing recent repairs",
+      "to invite the management team to a school open house",
+      "to request the management team to resolve campus safety problems",
+      "to report the completion of a new walkway construction project"
+    ],
+    "answer": 2,
+    "summaryExp": "교장이 시설관리팀에 보도 파손과 후문 조명 고장 문제를 알리며 “I respectfully urge your team to resurface the walkway and replace the faulty lights”라고 해결을 촉구하고 있으므로 ③이 정답입니다.",
+    "choiceExps": [
+      "X 임시 콘만 놓였을 뿐 수리가 완료되지 않았으며 감사가 목적이 아닙니다.",
+      "X 학교 공개 행사 초대는 전혀 언급되지 않았습니다.",
+      "O [정답] 안전 문제 해결(보도 재포장 및 조명 교체)을 공식 요청(request/solicit)하는 이메일입니다.",
+      "X 새 보도 완공 보고가 아니라 파손 보수 요청입니다."
+    ],
+    "theoryBox": "공공기관·이메일 목적 파악: 도입부(‘I am writing to ~’)와 후반부 요청 동사(‘urge/request/ask you to ~’) 두 문장만 정확히 읽어도 100% 맞힐 수 있습니다."
+  },
+  {
+    "id": "ENG-07",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 동사 병렬구조",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것을 고르시오.",
+    "passage": "The district launched the Youth Career Hub, an interactive center that provides ①<u>tailored</u> mentoring for high school students. It ②<u>hosts</u> weekend coding workshops and ③<u>career</u> seminars, tracks internship placements in partnership with local firms, and ④<u>offering</u> free portfolio reviews.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "주어 It에 연결되는 3개의 본동사가 ‘hosts ~, tracks ~, and offers ~’의 병렬 구조를 이루어야 하므로 ④의 offering은 offers로 고쳐야 합니다.",
+    "choiceExps": [
+      "O ① tailored(맞춤화된): 수동 의미의 과거분사가 명사 mentoring을 수식해 적절합니다.",
+      "O ② hosts: 단수 주어 It과 수일치한 3인칭 단수 현재동사로 적절합니다.",
+      "O ③ career: 명사 seminars를 수식하는 복합명사(career seminars)로 적절합니다.",
+      "X [정답] ④ offering → offers: A(hosts), B(tracks), and C(offers)의 동사 병렬 구조입니다."
+    ],
+    "theoryBox": "병렬구조 함정: ‘동사1 ~, 동사2 ~, and ~ing’ 형태는 9급 영어 어법의 대표 함정입니다. and 앞의 동사 시제와 수(3인칭 단수 -s)를 반드시 확인하세요."
+  },
+  {
+    "id": "ENG-08",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 분사의 능동/수동",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것을 고르시오.",
+    "passage": "Early irrigation systems transformed agriculture in many ways besides ①<u>watering</u> crops. With canals, communities could begin ②<u>reshaping</u> dry valleys to fit their needs, storing seasonal floodwater and ③<u>directing</u> streams toward fertile plots ④<u>selecting</u> to grow staple grains.",
+    "choices": [
+      "④",
+      "②",
+      "③",
+      "①"
+    ],
+    "answer": 0,
+    "summaryExp": "명사 plots(경작지)는 주곡을 재배하기 위해 ‘선택되는’ 대상이므로 수동 의미의 과거분사 selected가 뒤에서 수식해야 합니다(plots selected to grow staple grains).",
+    "choiceExps": [
+      "X [정답] ④ selecting → selected: 경작지(plots)가 선택하는 주체가 아니라 선택되는 대상이므로 과거분사여야 합니다.",
+      "O ② reshaping: begin은 동명사/to부정사를 모두 목적어로 취하므로 적절합니다.",
+      "O ③ directing: storing ~ and directing ~로 대등하게 연결된 분사구문입니다.",
+      "O ① watering: 전치사 besides의 목적어 역할을 하는 동명사로 적절합니다."
+    ],
+    "theoryBox": "후치수식 분사(명사 + ~ing / p.p.) 판별법: 수식받는 명사가 동작을 ‘직접 하면 ~ing’, ‘당하면 p.p.’입니다. 뒤에 목적어 없이 바로 to부정사가 이어지면 수동(p.p.)일 확률이 매우 높습니다."
+  },
+  {
+    "id": "ENG-09",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 주제 추론",
+    "stem": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Young entrepreneurs bring fresh energy, digital fluency, and adaptability to rural economies. Given fair access to mentorship and markets, they can revitalize shrinking towns and modernize local food production. Yet they confront steep obstacles. Securing startup loans is notoriously difficult without collateral such as real estate—something few people in their twenties possess. Moreover, rural ventures often demand long-term capital while remaining vulnerable to unpredictable weather events like droughts and late frosts.",
+    "choices": [
+      "the guaranteed financial profits of starting a rural business",
+      "the role of artificial intelligence in urban logistics",
+      "the potential of young rural entrepreneurs and the barriers they face",
+      "government plans to relocate rural residents to major cities"
+    ],
+    "answer": 2,
+    "summaryExp": "전반부는 청년 농촌 창업가들의 잠재력과 역할(revitalize shrinking towns)을, ‘Yet’ 이후 후반부는 담보 부족·장기 자본·기후 위험 등 그들이 직면한 장벽을 설명합니다.",
+    "choiceExps": [
+      "X 수익이 보장된다는 내용이 아니라 위험하고 자본 부담이 크다고 했습니다.",
+      "X 도시 물류나 AI는 지문에 등장하지 않습니다.",
+      "O [정답] 전반부(potential/role)와 역접 이후 후반부(barriers/obstacles)를 모두 포괄한 정확한 주제입니다.",
+      "X 농촌 주민을 대도시로 이주시키는 계획은 언급되지 않았습니다."
+    ],
+    "theoryBox": "역접(However / Yet) 구조의 주제 찾기: 글이 ‘A의 긍정적 역할 — Yet — A가 겪는 어려움’으로 이분화될 때, 한쪽만 담은 선지는 오답이고 양쪽을 함께 담은 선지가 정답입니다."
+  },
+  {
+    "id": "ENG-10",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 기관 안내 일치",
+    "stem": "다음 기관 안내문의 내용과 일치하는 것은?",
+    "passage": "National Institute for Public Health — Mission & Structure\nOur mission is to safeguard the health and welfare of all residents nationwide by advancing preventive medicine and community health services. Nine specialized bureaus, including six clinical research divisions and three public outreach offices, administer the institute's core programs. While our primary mandate is domestic, the cross-border nature of infectious diseases requires us to collaborate closely with international health bodies. Because complex health challenges cannot be solved by a single institution alone, we also partner regularly with other central ministries on shared initiatives.",
+    "choices": [
+      "Nine specialized bureaus administer the institute's core programs.",
+      "The institute focuses exclusively on medical care for senior citizens.",
+      "The institute avoids working with international organizations to keep its domestic focus.",
+      "The institute operates completely independently of other central ministries."
+    ],
+    "answer": 0,
+    "summaryExp": "본문에 “Nine specialized bureaus ... administer the institute's core programs”라고 명시되어 있으므로 ②가 정확히 일치합니다.",
+    "choiceExps": [
+      "O [정답] 9개 전문 부서(Nine specialized bureaus)가 핵심 프로그램을 운영한다는 본문과 정확히 일치합니다.",
+      "X ‘all residents nationwide’를 대상으로 하므로 노년층만 대상으로 한다는 진술은 틀립니다.",
+      "X 국제 보건기구와 긴밀히 협력해야 한다(collaborate closely with international health bodies)고 했습니다.",
+      "X 다른 중앙 부처들과 정기적으로 협력한다(partner regularly with other central ministries)고 했습니다."
+    ],
+    "theoryBox": "일치/불일치 오답 제조 공식: ‘all’ → ‘only/exclusively’, ‘collaborate’ → ‘avoid/independently’처럼 극단적 한정어나 반의어로 치환된 선지를 먼저 소거하세요."
+  },
+  {
+    "id": "ENG-11",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 문장 삽입",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "[주어진 문장]\nDesign your daily routine so that distracting habits, such as checking breaking news or scrolling through feeds, are confined to fixed time blocks.\n\nWhen you pilot a boat, you need situational awareness broad enough to spot reefs ahead yet narrow enough to keep your eyes on the compass. Managing deep work requires the same balance. ( ① ) You should stay informed about developments relevant to your goals, while filtering out unrelated noise. ( ② ) This does not mean adopting a total blackout strategy that ignores the world altogether. ( ③ ) Instead, it means structuring your information diet so trivial alerts never hijack your focus. ( ④ ) For example, you might set aside twenty minutes after breakfast for news and another twenty minutes in the evening for social media.",
+    "choices": [
+      "④",
+      "②",
+      "③",
+      "①"
+    ],
+    "answer": 0,
+    "summaryExp": "주어진 문장은 뉴스·피드 확인 같은 방해 습관을 ‘정해진 시간 블록(fixed time blocks)’으로 묶어 두라는 지침이며, ④ 뒤 문장이 ‘아침 식사 후 20분 뉴스, 저녁 20분 SNS’라는 구체적 시간표 예시(For example)로 바로 이어집니다.",
+    "choiceExps": [
+      "O [정답] ‘정보 식단 구조화(③ 뒤)’ → ‘고정 시간 블록에 배정(주어진 문장)’ → ‘아침 20분·저녁 20분 예시(④ 뒤)’로 완벽히 연결됩니다.",
+      "X ② 뒤의 ‘This’는 바로 앞 문장의 ‘불필요한 소음 차단’을 받아 ‘완전 차단은 아니다’로 이어져야 합니다.",
+      "X ③의 ‘Instead’는 바로 앞 부정문(‘does not mean ~’)과 직결되므로 사이에 끼어들 수 없습니다.",
+      "X ① 앞뒤는 항해 비유를 업무에 적용하는 도입부이므로 시간 블록 지침이 들어가기 이릅니다."
+    ],
+    "theoryBox": "문장 삽입 핵심 단서: ‘Instead/Rather’는 직전 부정문과 떼어 놓을 수 없고, ‘For example’ 뒤의 구체적 숫자(20분)는 직전 문장의 추상어(fixed time blocks)를 받습니다."
+  },
+  {
+    "id": "ENG-12",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 무관한 문장",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "As public institutions prepare for rapid advances in generative AI, the nature of administrative work is set to change substantially. ① To manage this transition smoothly, agencies must invest in continuous reskilling programs so employees can work effectively alongside new tools. ② Equally important is establishing clear ethical guidelines and safeguarding citizen data privacy during AI adoption. ③ Open dialogue between management and staff unions will also be vital to building trust in this era. ④ Several tech analysts predict that quantum computers will eventually outperform conventional silicon chips in cryptography. Taken together, these measures will help the public sector turn technological disruption into better civic services.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "글은 공공부문의 생성형 AI 도입에 따른 ‘대응 조치(these measures: 재교육, 윤리·개인정보 보호, 노사 대화)’를 나열하고 있습니다. ④만 양자컴퓨터의 암호 해독 성능을 언급해 흐름에서 이탈했습니다.",
+    "choiceExps": [
+      "O ① 첫 번째 대응 조치(직원 재교육 투자)로 자연스럽습니다.",
+      "O ② 두 번째 대응 조치(윤리 지침 및 개인정보 보호)로 이어집니다.",
+      "O ③ 세 번째 대응 조치(노사 간 열린 대화)로 마지막 문장의 ‘these measures’에 포함됩니다.",
+      "X [정답] ④ 생성형 AI 대비 행정 대응책과 무관한 양자컴퓨터 기술 전망입니다."
+    ],
+    "theoryBox": "무관한 문장 판별 팁: 마지막 문장의 요약 지시어(‘these measures/actions’)가 가리키는 목록에 속하지 않는 문장이 정답입니다."
+  },
+  {
+    "id": "ENG-13",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "The principle that organizations should distribute promotions and rewards strictly according to merit is compelling for several reasons.\n\n(A) A workplace that recognizes skill, diligence, and results tends to be far more productive than one that rewards everyone identically or relies on personal connections.\n(B) Basing advancement solely on merit also promotes fairness, since it judges candidates on verifiable achievement rather than background.\n(C) Two of these reasons mirror the classic arguments for merit-based hiring—efficiency and fairness.",
+    "choices": [
+      "(C) - (A) - (B)",
+      "(B) - (C) - (A)",
+      "(A) - (C) - (B)",
+      "(C) - (B) - (A)"
+    ],
+    "answer": 0,
+    "summaryExp": "주어진 글의 ‘several reasons’를 (C)가 ‘Two of these reasons — efficiency and fairness’로 받아 두 기준을 예고하고, (A)가 효율성(productive), (B)가 ‘also promotes fairness’로 공정성을 이어받아 (C)-(A)-(B)가 됩니다.",
+    "choiceExps": [
+      "O [정답] 예고(C: efficiency & fairness) → 첫째 설명(A: productive) → 둘째 추가(B: also fairness)의 정석 구조입니다.",
+      "X (B)의 ‘also’는 앞선 첫 번째 장점(효율성)을 전제하므로 맨 앞에 올 수 없습니다.",
+      "X ‘Two of these reasons’를 제시하는 (C)가 세부 설명(A)보다 먼저 나와야 합니다.",
+      "X (C)에서 예고한 순서(efficiency → fairness)와 (B)의 ‘also’ 연결에 어긋납니다."
+    ],
+    "theoryBox": "글의 순서 핵심 공식: 지시어(‘these reasons’)로 도입부를 잡고, 예고된 순서(‘A and B’)와 첨가어(‘also’)로 뒷순서를 확정하세요."
+  },
+  {
+    "id": "ENG-14",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Genuine active listening is a demanding discipline that requires __________. To listen well, you must set aside your own immediate impulses and concentrate fully on the speaker—something our brains naturally resist. As soon as another person begins speaking, your mind processes not only their words and tone but also a flood of your own judgments, counterarguments, and memories. In effect, you hear two competing channels at once: the speaker's voice and your internal monologue. Unless you deliberately restrain yourself from reacting prematurely, your attention drifts back to the noise inside your own head.",
+    "choices": [
+      "an extroverted temperament",
+      "a vivid artistic imagination",
+      "a high level of self-control",
+      "a desire for rapid promotion"
+    ],
+    "answer": 2,
+    "summaryExp": "본문 전체가 자신의 충동을 내려놓고(set aside your own impulses) 성급한 반응을 의도적으로 억제해야(deliberately restrain yourself) 한다고 반복하므로 ‘높은 수준의 자기 통제(a high level of self-control)’가 정답입니다.",
+    "choiceExps": [
+      "X 외향적 기질은 내면 소음을 억제하고 경청한다는 내용과 맞지 않습니다.",
+      "X 예술적 상상력은 본문에 언급되지 않았습니다.",
+      "O [정답] ‘set aside impulses’, ‘deliberately restrain yourself’를 정확히 재진술(paraphrase)한 표현입니다.",
+      "X 빠른 승진 욕구는 경청의 원리와 무관합니다."
+    ],
+    "theoryBox": "빈칸 추론의 본질은 ‘재진술(Paraphrasing)’입니다. 본문 속 핵심 동사구(set aside impulses, restrain yourself)를 명사구(self-control)로 압축한 선지를 찾으세요."
+  },
+  {
+    "id": "ENG-15",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "When public agencies publish overly complex policy reports filled with technical jargon, they often assume the public simply lacks interest in civic affairs. Yet communication studies reveal a different reality: citizens frequently disengage not out of apathy, but because __________. When essential eligibility rules or application deadlines are buried under dense bureaucratic prose, ordinary readers spend excessive mental energy just decoding basic requirements. Replacing obscure terminology with plain language and structured summaries dramatically increases citizen participation without diluting legal accuracy.",
+    "choices": [
+      "excessive linguistic complexity creates an unnecessary barrier to entry",
+      "they prefer printed newsletters over digital portals",
+      "government websites rarely update their visual design",
+      "technical experts disagree on the underlying budget figures"
+    ],
+    "answer": 0,
+    "summaryExp": "시민들이 무관심(apathy)해서가 아니라 난해한 관료적 문체 때문에 기본 요건을 해독하는 데 과도한 인지 에너지를 쓰게 되어 이탈한다는 맥락이므로 ‘과도한 언어적 복잡성이 불필요한 진입 장벽을 만든다’는 ②가 정답입니다.",
+    "choiceExps": [
+      "O [정답] ‘dense bureaucratic prose’, ‘excessive mental energy’와 ‘plain language increases participation’의 인과를 정확히 연결합니다.",
+      "X 인쇄물과 디지털 매체 선호 비교는 본문에 없습니다.",
+      "X 웹사이트 디자인 업데이트 여부는 언급되지 않았습니다.",
+      "X 예산 수치를 둘러싼 전문가 이견은 글의 주제가 아닙니다."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] ‘not A, but because B’ 구문은 빈칸 추론의 황금 자리입니다. 빈칸 뒤의 부연 설명(dense prose → excessive mental energy)과 해결책(plain language)에서 정답 단서가 나옵니다."
+  },
+  {
+    "id": "ENG-16",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "중",
+    "unit": "실용독해 · 공지문 세부정보",
+    "stem": "다음 도서관 이용 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "METRO EDUCATION LIBRARY — EXTENDED EXAM-SEASON HOURS\nFrom May 12 to June 20, the Main Reading Hall will remain open until 11:00 p.m. on weekdays and 8:00 p.m. on weekends. Please note that the Children's Zone and Multimedia Lab will maintain their regular 6:00 p.m. closing time.\nSeat reservations for the Main Reading Hall can be made online up to 24 hours in advance using a valid library membership ID. Reserved seats left unoccupied for more than 30 minutes after the booked start time will be automatically released to walk-in patrons. Beverages in sealed spill-proof tumblers are permitted, whereas all food items are strictly prohibited inside reading areas.",
+    "choices": [
+      "시험 기간 중 중앙 열람실은 평일 밤 11시까지 연장 운영된다.",
+      "예약 시작 후 30분 넘게 비어 있는 좌석은 현장 이용자에게 자동 배정된다.",
+      "어린이 자료실과 멀티미디어실도 평일 밤 11시까지 함께 연장된다.",
+      "밀폐형 텀블러에 담긴 음료는 열람 구역 반입이 허용된다."
+    ],
+    "answer": 2,
+    "summaryExp": "본문에 “the Children's Zone and Multimedia Lab will maintain their regular 6:00 p.m. closing time(기존 오후 6시 마감 유지)”이라고 명시되어 있으므로 ②는 불일치합니다.",
+    "choiceExps": [
+      "O [일치] remain open until 11:00 p.m. on weekdays.",
+      "O [일치] unoccupied for more than 30 minutes → automatically released to walk-in patrons.",
+      "X [정답·불일치] 어린이 자료실과 멀티미디어실은 연장 대상에서 제외되어 오후 6시 마감을 유지합니다.",
+      "O [일치] Beverages in sealed spill-proof tumblers are permitted."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] 공공기관 실용문에서 ‘Please note that ~’으로 시작하는 예외 조항은 90% 이상 정답(불일치) 선지로 출제됩니다."
+  },
+  {
+    "id": "ENG-17",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "상",
+    "unit": "어법 · 관계사 및 도치",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것을 고르시오.",
+    "passage": "Rarely ①<u>have</u> educational reforms succeeded without active teacher participation. When new curricula are introduced from the top down, classroom realities ②<u>are often overlooked</u>, leading to policies ③<u>what</u> look impressive on paper yet fail in practice. Therefore, policymakers must create channels ④<u>through which</u> teachers can co-design instructional standards.",
+    "choices": [
+      "①",
+      "③",
+      "②",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "③ 앞에는 선행사 policies가 존재하고 뒤에는 주어가 빠진 불완전한 절(look impressive ~)이 이어지므로, 선행사를 포함하는 what이 아니라 주격 관계대명사 that 또는 which를 써야 합니다.",
+    "choiceExps": [
+      "O ① have: 부정어구 Rarely가 문두로 나가 ‘조동사(have) + 주어(reforms) + p.p.(succeeded)’ 도치가 정확히 이루어졌습니다.",
+      "X [정답] ③ what → which/that: 선행사(policies)가 있으므로 what을 쓸 수 없습니다.",
+      "O ② are often overlooked: 교실 현실이 간과되는 수동태로 적절합니다.",
+      "O ④ through which: ‘전치사 + 관계대명사’ 뒤에 완전한 절(teachers can co-design instructional standards)이 와서 적절합니다."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] 관계사 3초 판별법: 선행사 있음 + 뒤 불완전 = which/that | 선행사 없음 + 뒤 불완전 = what | 선행사 있음 + 뒤 완전 = 전치사+which / 관계부사."
+  },
+  {
+    "id": "ENG-18",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 동의어",
+    "stem": "밑줄 친 mitigate와 문맥상 의미가 가장 가까운 것은?",
+    "passage": "To <u>mitigate</u> the impact of declining school-age populations on rural communities, regional education offices are converting unused classrooms into shared lifelong learning centers for local residents.",
+    "choices": [
+      "aggravate",
+      "alleviate",
+      "postpone",
+      "investigate"
+    ],
+    "answer": 1,
+    "summaryExp": "학령인구 감소의 부정적 충격을 유휴 교실의 평생학습센터 전환으로 ‘완화하다(mitigate)’는 문맥이므로 동의어는 ‘alleviate(완화하다)’입니다.",
+    "choiceExps": [
+      "X aggravate: 악화시키다 (반의어 함정).",
+      "O [정답] alleviate: (고통·충격 등을) 완화하다, 경감하다 (= mitigate, ease, lessen).",
+      "X postpone: 연기하다, 미루다.",
+      "X investigate: 조사하다."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] ‘완화하다’ 4대 빈출 어휘: mitigate = alleviate = ease = cushion. 반의어 aggravate / exacerbate(악화시키다)와 짝지어 반드시 익혀 두세요."
+  },
+  {
+    "id": "ENG-19",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "For decades, urban planners assumed that widening congested highways would permanently solve traffic jams.\n\n(A) As a result, within just a few years, the newly expanded lanes fill up again, returning commute times to their previous levels.\n(B) Traffic engineers call this counterintuitive pattern ‘induced demand,’ showing that supply often generates its own demand.\n(C) However, wider roads temporarily make driving faster and more convenient, which encourages more residents to switch from public transit to private cars.",
+    "choices": [
+      "(A) - (B) - (C)",
+      "(B) - (A) - (C)",
+      "(C) - (B) - (A)",
+      "(C) - (A) - (B)"
+    ],
+    "answer": 3,
+    "summaryExp": "통념(도로 확장 = 정체 해소)을 (C)가 ‘However’로 뒤집어 승용차 이용 증가를 설명하고, (A)가 ‘As a result’로 다시 막히는 결과를 제시한 뒤, (B)가 ‘this counterintuitive pattern’으로 ‘유발 수요(induced demand)’라 명명하며 마무리합니다.",
+    "choiceExps": [
+      "X (A)의 ‘As a result’는 원인 설명(C) 뒤에 와야 합니다.",
+      "X (B)의 ‘this counterintuitive pattern’이 가리키는 현상이 아직 제시되지 않았습니다.",
+      "X (B)가 결론인 (A)보다 먼저 오면 ‘반직관적 패턴’이 완결되기 전에 명명하는 격이 됩니다.",
+      "O [정답] 통념 반박(C: However) → 결과(A: As a result) → 개념 명명(B: this pattern)의 교과서적 논리 흐름입니다."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] 순서 배열에서 ‘this + 추상명사(this pattern)’는 앞선 전체 현상을 요약해 받는 마무리 문장인 경우가 많습니다."
+  },
+  {
+    "id": "ENG-20",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2026 출제유력",
+    "difficulty": "하",
+    "unit": "생활영어 · 업무 대화",
+    "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "A: Hi, David. Did you get the notice that we don't have to commute to the regional office for tomorrow's budget briefing?\nB: ___________________________ It saves everyone nearly two hours of travel.\nA: Definitely. Could you forward me the video conference link when you have a moment?\nB: Sure thing. I'll send it right over.",
+    "choices": [
+      "Yes, please remember to bring your parking pass.",
+      "No, I haven't submitted the budget sheet yet.",
+      "Yes, it's been switched to an online session.",
+      "No, the regional office is closed for renovations next month."
+    ],
+    "answer": 2,
+    "summaryExp": "A가 지역 교육청에 출근할 필요가 없다는 공지를 받았는지 묻고, B가 ‘이동 시간을 두 시간이나 아껴 준다’고 답하며 A가 화상회의 링크(video conference link)를 요청하므로 ‘온라인 회의로 전환되었다’는 ①이 정답입니다.",
+    "choiceExps": [
+      "X 온라인 전환으로 출근하지 않는데 주차증을 챙기라는 말은 모순입니다.",
+      "X 예산서 제출 여부는 회의 장소 변경 질문과 무관합니다.",
+      "O [정답] 출근 불필요 + 이동 시간 절약 + 화상회의 링크 요청의 세 단서를 모두 완벽히 연결합니다.",
+      "X 다음 달 리모델링 휴관은 내일 회의와 직접 연결되지 않습니다."
+    ],
+    "theoryBox": "[10년차 강사 코멘트] 실무 영어 대화에서는 바로 뒤 문장의 키워드(video conference link, saves travel)가 빈칸의 내용을 그대로 비춰 줍니다."
+  },
+  {
+    "id": "ENG-21",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "TOEIC·2026 국가직 9급 실용독해 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 업무 이메일 세부정보",
+    "stem": "다음 이메일의 내용과 일치하지 않는 것은?",
+    "passage": "To: All Regional Education Office Staff\nFrom: Training & Development Division\nSubject: Rescheduling of Annual Data Privacy Workshop\n\nDear Colleagues,\nPlease be advised that the Annual Data Privacy Workshop originally scheduled for Tuesday, October 14, has been moved to Thursday, October 16, from 2:00 PM to 4:30 PM due to auditorium maintenance. The venue remains unchanged (Main Auditorium, 3rd Floor). Attendance is mandatory for all administrative officers, and those unable to attend in person must complete the recorded online module by October 24. Refreshments will be provided in the lobby starting at 1:30 PM. If you have already registered, your registration will automatically transfer to the new date—no additional action is required.\n\nBest regards,\nMinji Park, Coordinator",
+    "choices": [
+      "연례 데이터 개인정보 보호 워크숍은 강당 보수 공사로 인해 10월 16일 목요일로 연기되었다.",
+      "이미 사전 등록을 마친 직원도 변경된 날짜에 맞추어 다시 등록 신청을 해야 한다.",
+      "현장 참석이 어려운 행정직 직원은 10월 24일까지 녹화된 온라인 강좌를 이수해야 한다.",
+      "워크숍 장소는 기존과 동일하게 3층 대강당에서 진행된다."
+    ],
+    "answer": 1,
+    "summaryExp": "마지막 문장에 “your registration will automatically transfer to the new date—no additional action is required(기존 등록은 새 날짜로 자동 이관되며 추가 조치가 필요 없다)”라고 명시되어 있으므로 ④가 일치하지 않습니다.",
+    "choiceExps": [
+      "O [일치] “moved to Thursday, October 16 ... due to auditorium maintenance”와 정확히 일치합니다.",
+      "X [정답·불일치] “automatically transfer ... no additional action is required”이므로 재등록할 필요가 없습니다. (TOEIC Part 7 및 2025~2026 9급 공무원 실용독해 최빈출 함정!)",
+      "O [일치] “those unable to attend in person must complete the recorded online module by October 24”와 일치합니다.",
+      "O [일치] “The venue remains unchanged (Main Auditorium, 3rd Floor)”와 일치합니다."
+    ],
+    "theoryBox": "【풀이 전략: TOEIC·9급 실용독해(이메일/공지) 30초 속독법】\n• 선지부터 먼저 읽고 핵심 키워드(날짜, 장소, 의무 대상, 재등록 여부, 마감일)를 잡은 뒤 지문에서 해당 문장만 스캔!\n• 필수 실용 어휘: reschedule(일정 변경), mandatory(의무적인), in person(대면으로/직접), automatically transfer(자동 이관되다), refreshments(다과)."
+  },
+  {
+    "id": "ENG-22",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "수능·7급 영어 추론형 변형",
+    "difficulty": "상",
+    "unit": "독해 · 함축 의미 추론",
+    "stem": "다음 글에서 밑줄 친 ‘measuring the shadow instead of the tree’가 의미하는 바로 가장 적절한 것은?",
+    "passage": "When public organizations evaluate educational programs, they often gravitate toward metrics that are easiest to count—such as attendance logs, hours logged on an online portal, or the number of handouts distributed. While these figures look tidy on annual reports, they rarely reveal whether students actually gained deeper analytical skills or lasting curiosity. By equating visible activity with genuine learning, evaluators end up _measuring the shadow instead of the tree_. Meaningful assessment requires resisting the comfort of simple tallies and designing tools that capture real cognitive growth, even when such evidence is messier to collect.",
+    "choices": [
+      "comparing a school’s historical performance with that of neighboring districts",
+      "focusing on easily quantifiable surface indicators rather than actual educational outcomes",
+      "reducing the total budget allocated to classroom supplies and printed handouts",
+      "relying exclusively on teachers’ subjective opinions without keeping attendance records"
+    ],
+    "answer": 1,
+    "summaryExp": "‘나무(진정한 학습·인지적 성장)’ 대신 ‘그림자(출석 기록·접속 시간·유인물 수처럼 세기 쉬운 겉보기 수치)’를 잰다는 비유는, 실제 교육 성과가 아니라 정량화하기 쉬운 표면적 지표에만 매달리는 오류를 뜻합니다.",
+    "choiceExps": [
+      "X [무관] 인근 교육청과의 비교 내용은 지문에 전혀 없습니다.",
+      "O [정답·함축 의미 일치] 바로 앞의 “equating visible activity with genuine learning(눈에 보이는 활동을 진정한 학습과 동일시함으로써)”과 뒤의 “resisting the comfort of simple tallies(단순 집계 수치의 안락함을 거부)”가 정답 ①(실제 교육 성과 대신 쉽게 정량화되는 표면적 지표에 집중하는 것)을 정확히 재진술(paraphrase)합니다.",
+      "X [오독] handouts(유인물)라는 단어만 따온 함정 선지이며 예산 삭감과는 무관합니다.",
+      "X [정반대] 지문은 교사의 주관적 의견에만 의존하는 문제가 아니라, 단순 수치·집계에 과도하게 의존하는 문제를 비판하고 있습니다."
+    ],
+    "theoryBox": "【풀이 전략: 수능·7급 고난도 ‘함축 의미 추론’ 공식】\n• 밑줄 친 비유 표현 자체를 직역하지 말고, **바로 앞뒤 문장의 추상적 재진술(Paraphrase)**을 찾으세요!\n• 대조 구도 파악: shadow(= metrics easiest to count, visible activity, simple tallies) vs tree(= deeper analytical skills, genuine learning, real cognitive growth)."
+  },
+  {
+    "id": "ENG-23",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "수능·2026 9급 독해 변형",
+    "difficulty": "중",
+    "unit": "독해 · 요약문 완성",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "For decades, urban planners assumed that widening congested highways would permanently eliminate traffic jams. However, empirical studies consistently demonstrate a counterintuitive effect known as “induced demand”: when extra lanes make driving temporarily faster, commuters who previously took subways or traveled off-peak switch to driving during rush hour. Within a few years, the expanded road fills back up to its original level of congestion. Consequently, experts argue that sustainable congestion relief depends less on expanding road capacity and more on improving public transit and pricing peak-hour road use.\n\n[요약문]\nAdding highway lanes often (A)__________ additional car travel rather than solving congestion permanently, so experts favor public transit and peak pricing for (B)__________ relief.",
+    "choices": [
+      "(A) alleviates — (B) discourages",
+      "(A) stimulates — (B) sustainable",
+      "(A) eliminates — (B) restricts",
+      "(A) stabilizes — (B) temporary"
+    ],
+    "answer": 1,
+    "summaryExp": "요약문: “Adding highway lanes often (A) stimulates(자극한다) additional car travel rather than solving congestion permanently, so experts favor public transit and peak pricing for (B) sustainable(지속 가능한) relief.”",
+    "choiceExps": [
+      "X [불일치] 도로 확장이 추가 차량 통행을 완화(alleviates)하는 것이 아니라 오히려 유발(stimulates)합니다.",
+      "O [정답] 【유발 수요(Induced Demand) 핵심 요약】 요약문 문맥(도로 확장이 추가 차량 통행을 유발(stimulates)하므로 전문가들은 대중교통 개선과 혼잡통행료 같은 지속 가능한(sustainable) 해결책을 강조한다)에 완벽히 부합합니다.",
+      "X [불일치] 영구적으로 제거(eliminates)하지 못한다는 것이 글의 핵심 반전(However)입니다.",
+      "X [불일치] 도로 확장이 통행을 안정화(stabilizes)한다는 것도 틀리고, 대중교통 개선을 일시적(temporary) 해결책으로 보는 것도 글의 주장과 반대입니다."
+    ],
+    "theoryBox": "【풀이 전략: 요약문 완성(A/B) 2단계 접근】\n1. 지문에서 ‘However / Consequently’ 뒤에 나오는 글의 핵심 반전과 결론을 먼저 파악하세요.\n2. 필수 고빈출 어휘: counterintuitive(직관에 반하는), induced demand(유발 수요), alleviate(완화하다), stimulate(자극·유발하다), sustainable(지속 가능한)."
+  },
+  {
+    "id": "ENG-24",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "TOEIC·2026 9급 실용어휘 변형",
+    "difficulty": "하",
+    "unit": "실용영어 · 업무 문맥 어휘",
+    "stem": "다음 업무 공지문의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "To ensure that all grant applications are reviewed fairly before the fiscal year ends, regional offices must submit their final budget proposals no later than 5:00 PM this Friday. Any documents received after the deadline will be automatically [          ] from the current funding cycle and deferred to the next quarter.",
+    "choices": [
+      "excluded",
+      "extracted",
+      "expanded",
+      "exhibited"
+    ],
+    "answer": 0,
+    "summaryExp": "마감 시간(deadline) 이후에 접수된 서류는 이번 분기 지원 대상에서 자동으로 ‘제외(excluded)’되고 다음 분기로 이월(deferred)된다는 문맥이 자연스럽습니다.",
+    "choiceExps": [
+      "O [정답] 【exclude A from B: A를 B에서 제외하다】 마감 후 접수된 문서는 이번 예산 지원 주기에서 자동으로 제외되어(excluded from) 다음 분기로 미뤄진다(deferred)는 실용 공문서 단골 표현입니다.",
+      "X [어휘 부적절] extract는 ‘(정보·성분 등을) 추출하다, 뽑아내다’라는 뜻으로 지원 대상 제외 문맥에 맞지 않습니다.",
+      "X [어휘 부적절] expand는 ‘확장하다, 넓히다’라는 뜻입니다.",
+      "X [어휘 부적절] exhibit는 ‘전시하다, (감정·특성을) 드러내다’라는 뜻입니다."
+    ],
+    "theoryBox": "【어휘 정리: ex- 접두사(밖으로) 4대 혼동 동사】\n• exclude (제외하다, 배제하다) ↔ include (포함하다)\n• extract (추출하다, 발췌하다)\n• expand (확장하다) ↔ contract (축소하다)\n• exhibit (전시하다, 보이다)\n• 공문서 핵심 표현: fiscal year(회계연도), no later than(~까지 늦지 않게), defer(연기·이월하다)."
+  },
+  {
+    "id": "ENG-25",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 출제 · 7급·수능 고난도",
+    "difficulty": "상",
+    "unit": "독해 · 고난도 빈칸 추론",
+    "stem": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "When people encounter information that threatens a deeply held belief, they rarely weigh the new evidence with neutral detachment. Instead, psychologists have observed a phenomenon called “motivated reasoning”: individuals scrutinize opposing data with extreme skepticism while accepting confirming anecdotes almost effortlessly. Ironically, higher analytical ability does not necessarily cure this bias. In several experiments, participants with strong numerical reasoning skills were actually better at finding clever excuses to dismiss valid statistics that clashed with their prior views. In other words, intelligence often serves less as an impartial judge of truth and more as [          ].",
+    "choices": [
+      "a reliable guarantee that individuals will revise mistaken beliefs quickly",
+      "a neutral filter that automatically eliminates emotional prejudice",
+      "an obstacle that prevents people from understanding complex numbers",
+      "a skilled defense attorney hired to protect preexisting convictions"
+    ],
+    "answer": 3,
+    "summaryExp": "높은 분석력·수리력을 가진 사람일수록 기존 신념과 충돌하는 타당한 통계를 기각할 영리한 변명을 더 잘 찾아낸다는 앞 문장을 요약하면, 지능은 진실의 공정한 판사라기보다 ‘기존의 신념을 변호하기 위해 고용된 유능한 변호사’ 역할을 한다는 ①이 정답입니다.",
+    "choiceExps": [
+      "X [정반대] 잘못된 신념을 빠르게 수정하도록 보장한다는 것도 글의 논지와 정반대입니다.",
+      "X [정반대] 지능이 감정적 편견을 자동으로 제거하는 중립적 필터라는 설명은 글의 핵심 주장(“higher analytical ability does not necessarily cure this bias”)과 정반대입니다.",
+      "X [불일치] 수리 능력이 높은 사람들이 복잡한 숫자를 이해하지 못하는 게 아니라, 이해하고도 기존 신념에 어긋나면 기각할 변명을 잘 찾아낸다는 내용입니다.",
+      "O [정답] 【대조 비유 완성: impartial judge(공정한 판사) ↔ skilled defense attorney(유능한 변호사)】 글의 핵심은 ‘동기화된 추론(motivated reasoning)’으로, 지능이 높을수록 편향이 사라지는 게 아니라 오히려 기존 신념(preexisting convictions)을 방어할 교묘한 논거를 더 잘 만들어낸다는 역설(Ironically)입니다. 따라서 ‘공정한 판사’와 정확히 대조되는 ‘기존 신념을 지키는 유능한 변호사’가 완벽한 정답입니다."
+    ],
+    "theoryBox": "【7급·수능 킬러 빈칸 추론 전략: ‘less as A and more as B’ 구문】\n• `less as A and more as B` (= A라기보다는 오히려 B로서) 구문이 나오면 **B는 반드시 A의 반의 개념 + 앞 문장의 핵심 요약**입니다!\n• 본문 대응: A = impartial judge of truth(공정한 판사) ↔ B = skilled defense attorney protecting preexisting convictions(기존 신념을 변호하는 변호사)."
+  },
+  {
+    "id": "ENG-26",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "어휘 · 문맥 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "As rising sea levels render several coastal lowlands increasingly unlivable, thousands of families are relocating to inland regions that remain far more __________.",
+    "choices": [
+      "vulnerable",
+      "barren",
+      "habitable",
+      "hostile"
+    ],
+    "answer": 2,
+    "summaryExp": "해수면 상승으로 해안 저지대가 ‘살기 어려워짐(unlivable)’에 따라 사람들이 반대 성격인 ‘더 살기 적합한(habitable)’ 내륙 지역으로 이주한다는 대조 문맥입니다.",
+    "choiceExps": [
+      "X. 【vulnerable: 취약한】 기후 재난에 더 위험한 지역을 뜻해 사람들이 떠나는 곳에 해당합니다.",
+      "X. 【barren: 척박한, 불모의】 농사나 거주가 어려운 땅을 뜻하므로 이주 목적지와 반대됩니다.",
+      "O. 【habitable: 거주 가능한, 살기에 적합한】 앞의 ‘unlivable(살 수 없는)’과 대조되는 이주 목적지의 특성으로 정확히 부합합니다.",
+      "X. 【hostile: 적대적인, 혹독한】 환경이 가혹하다는 뜻이므로 문맥과 정반대입니다."
+    ],
+    "theoryBox": "【2026 국가직 1번 어휘 대조 공식】\n• unlivable / inhospitable(살기 어려운) ↔ habitable / hospitable(살기 적합한).\n• barren(척박한) ↔ fertile(비옥한) / vulnerable(취약한) ↔ resilient(회복력 있는)."
+  },
+  {
+    "id": "ENG-27",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "어휘 · 문맥 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Her keynote speech was so __________ that the entire audience remained completely silent, captivated by every word until the final applause.",
+    "choices": [
+      "monotonous",
+      "compelling",
+      "trivial",
+      "tedious"
+    ],
+    "answer": 1,
+    "summaryExp": "청중 전체가 한마디도 놓치지 않고 완전히 매료되어(captivated) 집중했다는 결과로 보아, 기조연설이 ‘강렬하고 설득력 있는(compelling)’ 것이었습니다.",
+    "choiceExps": [
+      "X. 【monotonous: 단조로운】 지루하고 변화가 없다는 뜻으로 문맥과 반대입니다.",
+      "O. 【compelling: 눈을 뗄 수 없는, 강력히 끌어당기는, 설득력 있는】 ‘captivated by every word’와 정확히 호응합니다.",
+      "X. 【trivial: 사소한】 중요하지 않다는 뜻으로 청중을 사로잡는 연설과 어울리지 않습니다.",
+      "X. 【tedious: 지루한, 장황한】 monotonous와 같은 부정적 의미로 오답입니다."
+    ],
+    "theoryBox": "【공무원 빈출 ‘사로잡는 vs 지루한’ 형용사 쌍】\n• 긍정: compelling(강렬한), captivating(매혹적인), gripping(손에 땀을 쥐게 하는), engrossing(몰입시키는).\n• 부정: monotonous(단조로운), tedious(지루한), mundane(평범한), trivial(사소한)."
+  },
+  {
+    "id": "ENG-28",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "어휘 · 문맥 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Regrettably, recent medical reports indicate that adolescents' sleep quality is rapidly __________ due to excessive late-night smartphone usage.",
+    "choices": [
+      "recovering",
+      "thriving",
+      "deteriorating",
+      "stabilizing"
+    ],
+    "answer": 2,
+    "summaryExp": "‘유감스럽게도(Regrettably)’와 ‘심야 스마트폰 과다 사용 때문에’라는 부정적 원인에 이어지므로 수면의 질이 ‘악화되고 있다(deteriorating)’가 자연스럽습니다.",
+    "choiceExps": [
+      "X. 【recover: 회복되다】 상태가 좋아진다는 뜻으로 유감스러운 결과와 모순됩니다.",
+      "X. 【thrive: 번창하다, 잘 자라다】 긍정적 성장의 의미로 문맥과 반대입니다.",
+      "O. 【deteriorate: 악화되다, 나빠지다】 부정적 부사 ‘Regrettably’ 및 원인과 정확히 일치합니다.",
+      "X. 【stabilize: 안정되다】 긍정적 방향의 변화로 문맥과 맞지 않습니다."
+    ],
+    "theoryBox": "【‘악화되다’ 3대 필수 동사】\n• deteriorate(악화되다 — 자동사 주로 쓰임)\n• worsen(악화되다/악화시키다)\n• exacerbate / aggravate(더 악화시키다 — 타동사)"
+  },
+  {
+    "id": "ENG-29",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "The director advised the committee members to handle the personnel investigation __________ so that unverified rumors would not spread across the office.",
+    "choices": [
+      "publicly",
+      "discreetly",
+      "recklessly",
+      "outwardly"
+    ],
+    "answer": 1,
+    "summaryExp": "확인되지 않은 소문이 사무실에 퍼지지 않도록 인사 조사를 처리하라고 했으므로 ‘신중하게, 은밀하게(discreetly)’가 정답입니다.",
+    "choiceExps": [
+      "X. 【publicly: 공개적으로】 소문을 막으려는 의도와 정반대입니다.",
+      "O. 【discreetly: 신중하게, 조심스럽게, 남모르게】 비밀 유지와 소문 방지 목적에 정확히 부합합니다. (주의: discrete=별개의, 분리된)",
+      "X. 【recklessly: 무모하게, 경솔하게】 조심성 없는 태도로 문맥에 어긋납니다.",
+      "X. 【outwardly: 겉으로, 외견상】 비밀스러운 처리 방식과 무관합니다."
+    ],
+    "theoryBox": "【최빈출 철자 혼동 형용사 쌍】\n• discreet(신중한, 분별 있는) vs discrete(별개의, 분리된).\n• complement(보완하다) vs compliment(칭찬하다).\n• stationary(정지된) vs stationery(문구류)."
+  },
+  {
+    "id": "ENG-30",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 요구·주장 동사와 병렬구조",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "Modern public safety regulations demand that municipal agencies inspect aging bridges regularly and __________ any structural defects without delay.",
+    "choices": [
+      "to repair",
+      "repaired",
+      "repair",
+      "are repaired"
+    ],
+    "answer": 2,
+    "summaryExp": "요구 동사 ‘demand that + 주어 + (should) 동사원형’ 구문에서 ‘inspect’와 등위접속사 ‘and’로 병렬 연결되므로 동사원형 ‘repair’가 와야 합니다.",
+    "choiceExps": [
+      "X. 【to부정사 오류】 앞의 ‘inspect’가 원형이므로 ‘to repair’는 병렬이 깨집니다.",
+      "X. 【시제·병렬 파괴】 과거형 ‘repaired’는 앞의 동사원형 ‘inspect’와 병렬을 이루지 못합니다.",
+      "O. 【당위 that절 (should) 동사원형 + 병렬】 ‘demand that agencies (should) inspect ~ and repair ~’ 구조로 목적어(‘any structural defects’)를 취하는 능동 동사원형이 정확합니다.",
+      "X. 【수동태 오류】 뒤에 목적어 ‘any structural defects’가 있으므로 수동태 ‘are repaired’는 비문입니다."
+    ],
+    "theoryBox": "【요구·제안·명령·주장 동사 + that절 동사원형 공식】\n• 동사: demand, require, request, suggest, recommend, insist, propose, urge, order.\n• 형용사: essential, necessary, imperative, vital.\n• 당위(‘~해야 한다’) 의미일 때 that절 동사는 시제·인칭 무관하게 `(should) + 동사원형`!"
+  },
+  {
+    "id": "ENG-31",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 과거분사 후치수식과 본동사 판별",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "An ancient ceramic jar __________ in a sunken merchant ship off the southern coast is believed to have been produced during the Goryeo Dynasty.",
+    "choices": [
+      "discovering",
+      "discovers",
+      "was discovered",
+      "discovered"
+    ],
+    "answer": 3,
+    "summaryExp": "문장의 본동사는 ‘is believed’이므로 빈칸은 주어 ‘An ancient ceramic jar’를 뒤에서 수식하는 분사 자리이며, 도자기는 발견‘되는’ 대상이므로 과거분사 ‘discovered’가 맞습니다.",
+    "choiceExps": [
+      "X. 【능동·수동 오류】 도자기가 스스로 발견하는 주체가 아니므로 현재분사 ‘discovering’은 틀렸습니다.",
+      "X. 【본동사 중복】 접속사 없이 본동사 ‘discovers’가 오면 뒤의 ‘is believed’와 본동사가 둘이 되어 비문입니다.",
+      "X. 【본동사 중복】 ‘was discovered’ 역시 정동사이므로 접속사/관계대명사 없이 쓸 수 없습니다.",
+      "O. 【과거분사 후치수식】 ‘which was discovered’에서 ‘which was’가 생략된 과거분사구로, 수동 관계와 단일 본동사 원칙을 모두 충족합니다."
+    ],
+    "theoryBox": "【한 문장 1본동사 + 분사 후치수식 3초 판별법】\n1. 문장 뒤쪽에 진짜 본동사(`is believed`, `is thought`)가 이미 있는지 확인!\n2. 본동사가 이미 있다면 앞의 빈칸은 무조건 준동사(분사) 자리.\n3. 수식 명사가 행위를 당하는 대상(수동)이고 뒤에 목적어가 없으면 → 과거분사(p.p.)!"
+  },
+  {
+    "id": "ENG-32",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "어법 · 관계대명사 vs 관계부사",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "① Despite the rapid expansion of digital streaming platforms, the local cinema ② remains a vital cultural hub because it hosts community film festivals ③ located in a historic district ④ where was once the center of the city's textile industry.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "④의 관계사절 ‘___ was once the center...’에 주어가 빠져 있는 불완전한 절이므로, 관계부사 ‘where’가 아니라 주격 관계대명사 ‘which(또는 that)’로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【전치사 Despite】 뒤에 명사구(‘the rapid expansion...’)가 왔으므로 양보 전치사 ‘Despite’는 옳습니다.",
+      "X. 【주어·동사 수일치】 단수 주어 ‘the local cinema’에 맞춘 단수 동사 ‘remains’는 옳습니다.",
+      "X. 【과거분사 수식】 ‘a historic district’가 위치해 있는 상태이므로 ‘located’는 옳습니다.",
+      "O. 【관계부사 where vs 관계대명사 which】 선행사가 장소(‘a historic district’)라도 뒤 절에 주어가 빠져 불완전하면(‘___ was once...’) 반드시 관계대명사 ‘which/that’을 써야 합니다."
+    ],
+    "theoryBox": "【장소 선행사 함정: where vs which 절대 기준】\n• 선행사가 장소여도 무조건 `where`가 아니다!\n• 뒷절이 완전(주어·목적어 다 있음) → `where`.\n• 뒷절이 불완전(주어 또는 목적어 없음) → `which / that`!"
+  },
+  {
+    "id": "ENG-33",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "어법 · to부정사의 수동태",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "Although hydrogen fuel cells ① have demonstrated great potential for cutting carbon emissions and ② lowering urban air pollution, engineers admit how ③ remarkably costly it is to build nationwide refueling stations. “Those infrastructure obstacles are not expected ④ to resolve overnight,” the spokesperson noted.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "주어 ‘Those infrastructure obstacles(기반시설 장애물들)’는 스스로 해결하는 주체가 아니라 해결되는 대상이므로, ④ ‘to resolve’를 수동형 ‘to be resolved’로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【수일치·현재완료】 복수 주어 ‘hydrogen fuel cells’에 맞춘 ‘have demonstrated’는 옳습니다.",
+      "X. 【전치사 for + 동명사 병렬】 ‘for cutting ~ and lowering ~’으로 동명사 병렬이 정확합니다.",
+      "X. 【감탄·의문 부사 how + 부사 + 형용사】 ‘how remarkably costly it is’는 형용사 ‘costly’를 부사 ‘remarkably’가 꾸며 옳습니다.",
+      "O. 【to부정사 수동태】 장애물은 해결되는 대상이고 뒤에 목적어도 없으므로 ‘are not expected to be resolved’로 고쳐야 합니다."
+    ],
+    "theoryBox": "【to부정사 능동(to V) vs 수동(to be p.p.) 판별】\n• 의미상 주어가 사물/추상명사(challenges, obstacles, issues)이고, 타동사 뒤에 목적어가 없다면 → `to be p.p.`!"
+  },
+  {
+    "id": "ENG-34",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 준사역동사 help와 동명사 병렬",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "Educational mentoring programs ① depending on regular feedback can significantly help newly hired teachers ② adapts to classroom management challenges. Furthermore, digital platforms ③ that support mentoring allow teachers to share lesson plans, track student progress, and ④ exchange practical advice.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "준사역동사 ‘help + 목적어 + 목적격보어’ 자리에는 동사원형 또는 to부정사가 와야 하므로 ② ‘adapts’를 ‘adapt(또는 to adapt)’로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【분사 후치수식】 ‘depending on(~에 의존하는)’은 자동사 분사로 옳습니다.",
+      "O. 【준사역동사 help 구문】 ‘help + 목적어(newly hired teachers) + (to) 동사원형’이므로 3인칭 단수 동사 ‘adapts’는 틀렸습니다(‘adapt’ 또는 ‘to adapt’).",
+      "X. 【주격 관계대명사 that】 복수 선행사 ‘digital platforms’를 받는 ‘that support’는 옳습니다.",
+      "X. 【to부정사 병렬】 ‘to share ~, track ~, and exchange ~’로 동사원형 3개가 자연스럽게 병렬되어 옳습니다."
+    ],
+    "theoryBox": "【사역·준사역동사 목적격보어 핵심 정리】\n• make / have / let + O + 동사원형 (수동 관계일 땐 p.p.).\n• help + O + 동사원형 OR to부정사 (절대 -s나 -ing 불가!)."
+  },
+  {
+    "id": "ENG-35",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "생활영어 · 업무 메신저 대화",
+    "stem": "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Minho: Hi, the conference room projector won't turn on. What should I do? (09:15 am)\nSujin: Did you check the power cable and the remote batteries? (09:16 am)\nMinho: Yes, both are fine, and there's no error light. (09:16 am)\nSujin: Then we'll need the IT support team to inspect it. (09:17 am)\nMinho: Got it. _________________________________? (09:17 am)\nSujin: Call Mr. Park in the Facilities Office. He'll submit the ticket right away. (09:18 am)\nMinho: Thanks! Do you have his extension? (09:18 am)\nSujin: 2045. (09:19 am)",
+    "choices": [
+      "When will the new projector be delivered",
+      "Who should I contact about this",
+      "Where did you put the spare batteries",
+      "Why does this projector always break before meetings"
+    ],
+    "answer": 1,
+    "summaryExp": "바로 뒤 응답에서 Sujin이 ‘시설과 박 주무관에게 전화하세요(Call Mr. Park...)’라고 담당자를 안내하므로, 빈칸은 연락할 담당자를 묻는 질문이어야 합니다.",
+    "choiceExps": [
+      "X. 【주제 이탈】 교체 배송이 아니라 수리 점검 상황이며 응답도 시기가 아닙니다.",
+      "O. 【담당자 문의】 ‘이 일로 누구에게 연락해야 하나요?’라는 질문이 뒤의 ‘Call Mr. Park’과 정확히 호응합니다.",
+      "X. 【이미 확인 완료】 배터리는 이미 이상 없다고 확인한 뒤이므로 어색합니다.",
+      "X. 【불평 표현】 단순 불평은 특정 담당자 안내 응답과 이어지지 않습니다."
+    ],
+    "theoryBox": "【공무원 메신저/전화 생활영어 10초 풀이법】\n• 빈칸 바로 ‘뒷문장(상대의 응답)’의 핵심 정보(사람/시간/장소/비용)를 보고 의문사(Who/When/Where/How much)를 1:1 매칭하세요!"
+  },
+  {
+    "id": "ENG-36",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "생활영어 · 예약 대화",
+    "stem": "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Caller: Hello, I'd like to book a shuttle van from the train station. (11:05 am)\nAgent: Sure! How many passengers are in your party? (11:06 am)\nCaller: Six people, plus several large suitcases. (11:07 am)\nAgent: _____________________________________? (11:07 am)\nCaller: Grand Harbor Hotel. How long does it take from the station? (11:08 am)\nAgent: About 15 minutes depending on traffic. (11:09 am)",
+    "choices": [
+      "Would you prefer a compact sedan",
+      "How long will you stay at the hotel",
+      "Where is your group headed",
+      "What time does your train depart"
+    ],
+    "answer": 2,
+    "summaryExp": "Caller가 바로 ‘Grand Harbor Hotel’이라는 목적지를 답하고 있으므로, 행선지를 묻는 ‘Where is your group headed?’가 정확합니다.",
+    "choiceExps": [
+      "X. 【차량 크기 모순】 6명과 큰 짐이 여러 개라고 했는데 소형 세단을 권하는 것은 부적절합니다.",
+      "X. 【체류 기간 질문】 숙박 일수가 아니라 목적지 이름을 답했으므로 틀렸습니다.",
+      "O. 【행선지 질문】 ‘일행분들은 어디로 가시나요?’가 호텔 이름 응답과 완벽히 연결됩니다.",
+      "X. 【시간 질문】 열차 출발 시각이 아니라 목적지 장소가 응답으로 나왔습니다."
+    ],
+    "theoryBox": "【교통·예약 생활영어 필수 표현】\n• Where are you headed? = 어디로 가시나요?\n• How many are in your party? = 일행이 몇 분이신가요?\n• How long does it take to get there? = 거기까지 얼마나 걸리나요?"
+  },
+  {
+    "id": "ENG-37",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 공공 정책 안내문 일치",
+    "stem": "다음 시(市) 재활용 정책 안내문의 내용과 일치하는 것은?",
+    "passage": "Simpler Municipal Recycling Standards\nTo make recycling effortless and maximize environmental gains, our city is standardizing waste sorting rules across all districts.\n• Residents can recycle the exact same items whether at home, school, or work.\n• You no longer need to look up district-specific recycling lists.\nDefault 4-Bin System for Households & Schools:\n1. General (non-recyclable) waste\n2. Food waste (may be combined with yard trimmings where appropriate)\n3. Clean paper and cardboard\n4. Other dry recyclables (plastics, cans, and glass bottles)",
+    "choices": [
+      "종이와 골판지는 플라스틱, 캔, 유리병과 동일한 수거함에 혼합 배출해야 한다.",
+      "학교에서 배출하는 재활용 가능 품목은 가정과 다르게 별도 기준이 적용된다.",
+      "시민들은 매월 거주 구청별 재활용 가능 품목 목록을 새로 확인해야 한다.",
+      "적절한 경우 정원 잔가지 등 마당 폐기물을 음식물 쓰레기통에 함께 배출할 수 있다."
+    ],
+    "answer": 3,
+    "summaryExp": "2번 항목에 ‘Food waste (may be combined with yard trimmings where appropriate)’라고 명시되어 있으므로 첫 번째 진술이 정확히 일치합니다.",
+    "choiceExps": [
+      "X. 【용기 분리 위배】 종이(3번)와 플라스틱·캔·유리(4번)는 별도의 수거함으로 구분됩니다.",
+      "X. 【본문 반대】 ‘the exact same items whether at home, school, or work’와 정반대입니다.",
+      "X. 【본문 반대】 ‘no longer need to look up district-specific lists’와 반대입니다.",
+      "O. 【세부 내용 일치】 ‘may be combined with yard trimmings where appropriate’와 완벽히 일치합니다."
+    ],
+    "theoryBox": "【공공 안내문 일치·불일치 속독 팁】\n• 괄호 `( )` 안의 조건, `only`, `no longer`, `except`, `separate` 같은 한정어에서 정답과 오답이 100% 갈립니다!"
+  },
+  {
+    "id": "ENG-38",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 공공요금 안내문 목적·어휘",
+    "stem": "다음 글의 밑줄 친 ‘strain’과 문맥상 의미가 가장 가까운 것은?",
+    "passage": "Seasonal Electricity Tariff Notice\nDuring spring and autumn, when power generation reserves are abundant, households and small shops will benefit from a reduced off-peak tariff. During peak summer and winter months, rates will rise by approximately 12% to reflect higher supply costs. This seasonal pricing encourages a 10% drop in peak consumption, which helps reduce the strain on our regional power grid and avoids expensive infrastructure overhauls that would raise utility bills for everyone.",
+    "choices": [
+      "diversity",
+      "pressure",
+      "pattern",
+      "origin"
+    ],
+    "answer": 1,
+    "summaryExp": "전력 소비를 줄여 지역 전력망에 가해지는 ‘strain(부담, 압박)’을 낮춘다는 문맥이므로 ‘pressure’가 가장 가깝습니다.",
+    "choiceExps": [
+      "X. 【diversity: 다양성】 문맥과 무관합니다.",
+      "O. 【strain = pressure / burden】 시스템에 가해지는 과부하·압박을 뜻하는 ‘pressure’가 정확합니다.",
+      "X. 【pattern: 양상, 패턴】 부담이라는 의미가 없습니다.",
+      "X. 【origin: 기원】 문맥과 맞지 않습니다."
+    ],
+    "theoryBox": "【실용독해 다의어 ‘strain’ 필수 의미】\n• 명사: 압박·부담(pressure/burden), 긴장, 염좌(근육 삠), (생물) 변종·균주.\n• 동사: 안간힘을 쓰다, 혹사하다, (체로) 거르다."
+  },
+  {
+    "id": "ENG-39",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 업무 이메일 목적",
+    "stem": "다음 이메일을 쓴 목적으로 가장 적절한 것은?",
+    "passage": "To: k.park@edoffice.go.kr\nFrom: m.choi@edoffice.go.kr\nSubject: Review of Annual Education Forum Venue\n\nDear Mr. Park,\nThank you for sending the draft plan for the 30th Annual Education Forum. Your idea to invite both local teachers and international researchers is impressive.\nHowever, after reviewing the expected attendance, I am concerned that the proposed auditorium will be too cramped. Since registration has already exceeded last year's figures, we will need a larger space.\nHow about booking the Civic Convention Center instead? If budget limits were the reason for selecting the smaller hall, our finance team can review a budget adjustment.\nPlease send me an updated proposal by Friday.\nBest regards,\nMina Choi, Planning Division",
+    "choices": [
+      "제안된 강당의 사용 예약을 최종 승인하려고",
+      "예산 부족을 이유로 연례 포럼 개최를 취소하려고",
+      "행사를 위해 더 넓은 장소로 변경할 것을 제안하려고",
+      "해외 연구자 초청 일정을 다음 달로 연기하려고"
+    ],
+    "answer": 2,
+    "summaryExp": "제안된 강당이 너무 좁을 것(too cramped)을 우려하며 ‘How about booking the Civic Convention Center instead?’라고 더 넓은 장소를 제안하는 이메일입니다.",
+    "choiceExps": [
+      "X. 【내용 반대】 제안된 강당이 좁아 변경을 요청하고 있습니다.",
+      "X. 【내용 반대】 예산 조정이 가능하다고 했으며 행사 취소는 언급되지 않았습니다.",
+      "O. 【핵심 목적 적중】 더 큰 장소(Civic Convention Center) 예약을 제안하고 수정안을 요청하는 것이 본문의 핵심입니다.",
+      "X. 【무근거】 해외 연구자 초청 연기는 글에 없습니다."
+    ],
+    "theoryBox": "【업무 이메일 목적 파악 공식】\n• 첫 문단(감사/칭찬)은 예의상 인사! 진짜 목적은 `However` 뒤와 `How about ~? / Could you please ~?` 문장에 들어 있습니다."
+  },
+  {
+    "id": "ENG-40",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 공문 이메일 목적",
+    "stem": "다음 이메일의 목적으로 가장 적절한 것은?",
+    "passage": "To: director@centralarchive.org\nFrom: h.kim@univ.ac.kr\nSubject: Request for Archive Access — Regional School History Study\n\nDear Director,\nI am currently conducting a research project on the history of regional public schools, and the historical records preserved at your archive would be invaluable to my study.\nI understand that accessing the special collection requires official approval. I am happy to submit any institutional verification documents needed and will strictly adhere to all handling guidelines.\nI would greatly appreciate it if you could grant me permission to access the archive next month.\nSincerely,\nHyejin Kim",
+    "choices": [
+      "기록관의 문서 보존 규정 개정을 건의하려고",
+      "대출한 역사 서적의 반납 기한을 연장하려고",
+      "연구 프로젝트의 공동 집필을 제안하려고",
+      "기록관 특수 자료실 이용 허가를 요청하려고"
+    ],
+    "answer": 3,
+    "summaryExp": "‘grant me permission to access the archive next month’에서 기록관 자료 이용 권한(허가)을 요청하려는 목적이 분명히 드러납니다.",
+    "choiceExps": [
+      "X. 【내용 반대】 규정을 철저히 준수하겠다고(strictly adhere to) 했습니다.",
+      "X. 【언급 없음】 대출 반납 연기는 나오지 않습니다.",
+      "X. 【언급 없음】 공동 집필 제안은 없습니다.",
+      "O. 【목적 일치】 공식 승인(official approval)과 이용 허가(permission to access)를 정중히 요청하고 있습니다."
+    ],
+    "theoryBox": "【공손한 요청 이메일 핵심 구문】\n• I would greatly appreciate it if you could + V... (…해 주시면 대단히 감사하겠습니다)\n• grant permission to V (…할 권한을 부여하다) / adhere to = comply with (규정을 준수하다)."
+  },
+  {
+    "id": "ENG-41",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 유해 폐기물 안내문",
+    "stem": "다음 안내문의 목적으로 가장 적절한 것은?",
+    "passage": "Safe Handling of Household Chemical Waste\nUnused household items that are flammable or toxic—such as old paint cans, lithium batteries, pesticides, and fluorescent bulbs—are classified as Household Chemical Waste (HCW). Pouring them down sinks or mixing them with ordinary garbage harms both sanitation workers and groundwater.\nRecommended Actions:\n• Buy only what you need and choose eco-friendly substitutes whenever possible.\n• Drop off leftover HCW at designated community collection centers or monthly drop-off events.\n• Always check your municipal waste office website for local sorting instructions before disposal.",
+    "choices": [
+      "to advertise a new line of eco-friendly household paints",
+      "to encourage proper and safe disposal of household chemical waste",
+      "to report a recent groundwater contamination accident",
+      "to recruit volunteers for monthly waste collection events"
+    ],
+    "answer": 1,
+    "summaryExp": "가정용 유해 화학 폐기물(HCW)을 일반 쓰레기에 버릴 때의 위험성을 알리고 안전한 배출·수거 방법을 안내하는 글입니다.",
+    "choiceExps": [
+      "X. 【부분 과장】 친환경 대체품 선택은 권고 사항 중 하나일 뿐 특정 페인트 광고가 아닙니다.",
+      "O. 【글의 목적 정확 일치】 안전한 처리(proper and safe disposal)를 장려·안내하는 것이 전체 요지입니다.",
+      "X. 【언급 없음】 최근 오염 사고 보도는 없습니다.",
+      "X. 【언급 없음】 자원봉사자 모집 내용이 아닙니다."
+    ],
+    "theoryBox": "【공공 안전 안내문 핵심 동사 어휘】\n• dispose of(처리하다·버리다) / drop off(내려놓다·반납하다) / ordinary(= regular, 일반의) / flammable(가연성의)."
+  },
+  {
+    "id": "ENG-42",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 자원봉사 공고 불일치",
+    "stem": "다음 자원봉사 프로그램 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "Greenwood Botanical Garden Volunteer Program\nDo you enjoy sharing nature with visitors? Join us as a garden docent or visitor host!\nYour Responsibilities:\n• Welcoming guests and answering general inquiries\n• Assisting with or leading weekend guided walks\nWe welcome both weekly commitments and flexible participation during holidays or special exhibitions. Selected volunteers receive full orientation, first-aid training, an official vest, and a guidebook at no cost.\nTo apply, visit www.greenwoodgarden.org and submit the online form.",
+    "choices": [
+      "매주 정기적으로 활동하거나 휴일·특별전 기간에 유연하게 참여할 수 있다.",
+      "자원봉사자는 방문객을 맞이하고 일반적인 문의에 답하는 역할을 맡는다.",
+      "지원자는 자원봉사 신청서를 제출하기 전에 응급처치 교육을 반드시 미리 이수해야 한다.",
+      "자원봉사 신청은 공식 웹사이트에서 온라인 양식을 작성해 제출해야 한다."
+    ],
+    "answer": 2,
+    "summaryExp": "응급처치 교육(first-aid training)은 선발된 자원봉사자에게 기관이 무료로 제공하는 지원 사항이지, 신청 전 필수 요건이 아닙니다.",
+    "choiceExps": [
+      "X. 【일치】 ‘both weekly commitments and flexible participation during holidays...’와 일치합니다.",
+      "X. 【일치】 ‘Welcoming guests and answering general inquiries’와 일치합니다.",
+      "O. 【불일치 적중】 ‘Selected volunteers receive ~ first-aid training ~ at no cost’이므로 선발 후 기관이 무료 제공합니다.",
+      "X. 【일치】 ‘visit www.greenwoodgarden.org and submit the online form’과 일치합니다."
+    ],
+    "theoryBox": "【안내문 단골 함정: ‘사전 요건’ vs ‘선발 후 지원’】\n• `Selected volunteers receive training` = 선발 후 제공!\n• 이를 ‘신청 전 이수해야 한다’로 바꾸는 것이 2026 지방직 실전 함정입니다."
+  },
+  {
+    "id": "ENG-43",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "실용독해 · 시설 공사 안내 불일치",
+    "stem": "다음 캠퍼스 신축 공사 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "Science Innovation Campus — Construction Notice\nWe are expanding our research wing to foster cross-disciplinary collaboration. Construction starts in February 2026 and is scheduled to finish in late 2027.\nWhat Nearby Residents Should Know:\n• Work hours are 7:30 a.m.–4:00 p.m., Monday through Friday. Occasional evening or weekend work may occur if weather delays arise.\n• No neighborhood road closures are planned.\n• Utility services (water, gas, and electricity) will remain uninterrupted.\n• Heavy construction vehicle traffic via the North Gate will peak between 6:30 a.m.–7:30 a.m. and 4:00 p.m.–4:45 p.m.",
+    "choices": [
+      "이번 연구동 확장은 학제 간 연구 협력을 촉진하기 위해 추진된다.",
+      "기상 악화로 공사가 지연될 경우 예외적으로 저녁이나 주말 작업이 진행될 수 있다.",
+      "공사 기간 중 인근 지역의 수도·가스·전기 공급은 중단 없이 유지될 예정이다.",
+      "북문을 통한 공사 차량 통행량은 오전 시간대에만 집중적으로 증가할 것이다."
+    ],
+    "answer": 3,
+    "summaryExp": "북문 공사 차량 혼잡 시간은 오전(6:30~7:30 a.m.)뿐만 아니라 오후(4:00~4:45 p.m.)에도 집중된다고 명시되어 있습니다.",
+    "choiceExps": [
+      "X. 【일치】 ‘foster cross-disciplinary collaboration’과 일치합니다.",
+      "X. 【일치】 ‘Occasional evening or weekend work may occur if weather delays arise’와 일치합니다.",
+      "X. 【일치】 ‘Utility services ... will remain uninterrupted’와 일치합니다.",
+      "O. 【불일치 적중】 ‘6:30 a.m.–7:30 a.m. and 4:00 p.m.–4:45 p.m.’으로 오전과 오후 모두 혼잡합니다. ‘오전만(only in the morning)’은 오답 함정입니다."
+    ],
+    "theoryBox": "【일치·불일치 극단어 주의보】\n• 선지에 `only / exclusively / never / always`가 보이면 본문의 시간·조건이 2개 이상인지 즉시 대조하세요!"
+  },
+  {
+    "id": "ENG-44",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "어휘 · 실용 문맥 어휘",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Because the newly drafted curriculum guideline contained several __________ clauses, school principals asked the Ministry of Education for clearer interpretation.",
+    "choices": [
+      "ambiguous",
+      "explicit",
+      "transparent",
+      "straightforward"
+    ],
+    "answer": 0,
+    "summaryExp": "학교장들이 교육부에 ‘더 명확한 해석(clearer interpretation)’을 요청했으므로, 초안 조항들이 ‘모호한(ambiguous)’ 상태였음을 알 수 있습니다.",
+    "choiceExps": [
+      "O. 【ambiguous: 애매모호한, 다의적인】 명확한 해석을 요청한 원인으로 가장 정확합니다.",
+      "X. 【explicit: 명시적인, 분명한】 문맥과 정반대입니다.",
+      "X. 【transparent: 투명한, 명백한】 문맥과 반대입니다.",
+      "X. 【straightforward: 간단한, 명료한】 해석 요청 이유와 모순됩니다."
+    ],
+    "theoryBox": "【행정·법령 지문 단골 반의어 쌍】\n• ambiguous / vague / obscure(모호한) ↔ explicit / clear-cut / unambiguous(명확한)."
+  },
+  {
+    "id": "ENG-45",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "어법 · 부정어 도치",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "Not only __________ the school's annual budget shortfall, but the new grant also funded modern science laboratories.",
+    "choices": [
+      "did the grant resolve",
+      "the grant resolved",
+      "resolved the grant",
+      "was the grant resolved"
+    ],
+    "answer": 0,
+    "summaryExp": "부정어구 ‘Not only’가 문두에 오면 뒤의 주절은 의문문 어순(‘조동사 + 주어 + 동사원형’)으로 도치되어야 하며, 목적어(‘shortfall’)가 있으므로 능동형 ‘did the grant resolve’가 맞습니다.",
+    "choiceExps": [
+      "O. 【부정어 문두 도치(일반동사)】 과거 일반동사 ‘resolve’의 도치 형태는 ‘did + 주어(the grant) + 동사원형(resolve)’입니다.",
+      "X. 【도치 누락】 ‘Not only’가 문두에 왔는데 평서문 어순을 써서 비문입니다.",
+      "X. 【일반동사 직접 도치 오류】 일반동사는 주어 앞으로 직접 나갈 수 없고 조동사 do/does/did를 빌려야 합니다.",
+      "X. 【수동태 오류】 뒤에 목적어(‘the school's annual budget shortfall’)가 있으므로 수동태는 틀렸습니다."
+    ],
+    "theoryBox": "【부정어 도치 3초 공식】\n• 문두에 `Never / Rarely / Seldom / Little / Not only / Only + 부사구` → 뒤는 의문문 어순!\n• be동사/조동사: `V + S` / 일반동사: `do/does/did + S + 동사원형`."
+  },
+  {
+    "id": "ENG-46",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "어법 · 분사구문 의미상 주어 일치",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "__________ with a heavy workload during the final audit, the administrative officer decided to postpone her vacation by two weeks.",
+    "choices": [
+      "Overwhelmed",
+      "Overwhelming",
+      "To overwhelm",
+      "Having overwhelmed"
+    ],
+    "answer": 0,
+    "summaryExp": "주절의 주어 ‘the administrative officer(행정관)’가 과중한 업무에 ‘압도당한(수동)’ 상태이므로 과거분사 ‘Overwhelmed’로 시작하는 분사구문이 맞습니다.",
+    "choiceExps": [
+      "O. 【수동 분사구문】 ‘(Being) Overwhelmed with ~’로 감정·상태 유발 타동사의 수동 과거분사가 정확합니다.",
+      "X. 【능동 분사 오류】 ‘Overwhelming’은 ‘남을 압도하는’ 뜻으로 주어(행정관)가 업무에 압도당한 문맥과 맞지 않습니다.",
+      "X. 【to부정사 오류】 목적(‘압도하기 위해’)이 되어 의미가 통하지 않습니다.",
+      "X. 【능동 완료분사 오류】 뒤에 목적어가 없고 전치사 ‘with’가 이어지므로 수동형이어야 합니다."
+    ],
+    "theoryBox": "【분사구문 능동(V-ing) vs 수동(p.p.) 3초 공식】\n• 콤마 뒤 ‘주절의 주어’를 분사 앞에 붙여 해석!\n• 뒤에 목적어 없고 `with / by / in` 전치사가 따라오면 95% 과거분사(p.p.)!"
+  },
+  {
+    "id": "ENG-47",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "하",
+    "unit": "생활영어 · 직무 일정 조율",
+    "stem": "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "A: Hi, Sarah. Do you have a minute to go over the quarterly budget report?\nB: I'd love to, but I'm heading into a committee meeting in five minutes.\nA: Oh, no problem at all. ___________________________________?\nB: How about 2:30 p.m. right after lunch? My afternoon is completely open.",
+    "choices": [
+      "When would be a good time to catch up later today",
+      "Where is the committee meeting being held",
+      "Why didn't you finish the budget report yesterday",
+      "Who else is attending the committee meeting"
+    ],
+    "answer": 0,
+    "summaryExp": "B가 ‘점심 직후 오후 2시 30분은 어때요?’라고 대안 시간을 제안하므로, 오늘 나중에 언제 시간이 괜찮은지 묻는 질문이 들어가야 합니다.",
+    "choiceExps": [
+      "O. 【일정 재조정 질문】 ‘오늘 나중에 언제 얘기하면 좋을까요?’가 오후 2:30 제안과 자연스럽게 연결됩니다.",
+      "X. 【장소 질문】 응답이 시간이므로 어긋납니다.",
+      "X. 【문맥 이탈】 상대방의 회의 일정 때문에 미루는 상황입니다.",
+      "X. 【인물 질문】 참석자가 아니라 미팅 가능 시각을 답했습니다."
+    ],
+    "theoryBox": "【직장 영어 일정 조율 핵심 표현】\n• go over = review(검토하다) / catch up(이야기를 나누다·진척을 확인하다).\n• My afternoon is open = 오후에는 시간이 비어 있어요."
+  },
+  {
+    "id": "ENG-48",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "어휘 · 구동사 문맥 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "The school board decided to __________ the outdated dress code policy after receiving hundreds of petitions from students and parents.",
+    "choices": [
+      "do away with",
+      "put up with",
+      "come up with",
+      "keep up with"
+    ],
+    "answer": 0,
+    "summaryExp": "학생·학부모의 수백 건 청원 이후 ‘시대에 뒤떨어진(outdated)’ 복장 규정을 ‘폐지하기로(do away with)’ 결정했다는 문맥입니다.",
+    "choiceExps": [
+      "O. 【do away with: ~을 폐지하다, 없애다(= abolish)】 ‘outdated policy’와 정확히 호응합니다.",
+      "X. 【put up with: ~을 참다, 견디다(= tolerate)】 정책 폐지 문맥과 맞지 않습니다.",
+      "X. 【come up with: (아이디어·방안을) 떠올리다】 이미 오래된 규정을 새로 떠올릴 수 없습니다.",
+      "X. 【keep up with: ~을 따라잡다】 시대에 뒤떨어진 규정을 따라잡는다는 것은 어색합니다."
+    ],
+    "theoryBox": "【공무원 4대 필수 ‘동사+부사+with’ 구동사】\n• do away with = 폐지하다(abolish)\n• put up with = 참다(tolerate)\n• come up with = 생각해 내다(devise)\n• keep up with = 따라잡다(stay abreast of)"
+  },
+  {
+    "id": "ENG-49",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "어법 · 가정법 혼합 및 과거완료",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "Had the regional office installed backup generators before the typhoon hit, the emergency communication network __________ during the blackout.",
+    "choices": [
+      "would not have failed",
+      "will not fail",
+      "would not fail",
+      "had not failed"
+    ],
+    "answer": 0,
+    "summaryExp": "‘Had + 주어 + p.p.’는 ‘If + 주어 + had + p.p.’의 if 생략 도치(가정법 과거완료)이며, 과거 정전 당시(‘during the blackout’)의 반대 결과이므로 주절은 ‘would not have p.p.’가 와야 합니다.",
+    "choiceExps": [
+      "O. 【가정법 과거완료 도치】 과거 사실의 반대 가정(‘Had ~ installed’) + 과거 결과(‘would not have failed’)가 완벽히 호응합니다.",
+      "X. 【직설법 미래】 가정법 과거완료 조건절과 시제가 맞지 않습니다.",
+      "X. 【혼합가정법 부적합】 ‘now/today’ 같은 현재 시점 부사가 없고 과거 사건(‘during the blackout’)이므로 과거완료 주절이 맞습니다.",
+      "X. 【조동사 누락】 가정법 주절에는 반드시 조동사 과거형(would/could/might)이 필요합니다."
+    ],
+    "theoryBox": "【가정법 if 생략 도치 3대 패턴】\n• `Were I you, I would...` (가정법 과거)\n• `Had S p.p., S would have p.p.` (가정법 과거완료)\n• `Should S V, ...` (가정법 미래/조건)"
+  },
+  {
+    "id": "ENG-50",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "실용독해 · 도서관 이용 안내문",
+    "stem": "다음 시립도서관 안내문의 내용과 일치하는 것은?",
+    "passage": "Metro Public Library — Digital Lending Update\nEffective July 1, 2027, registered cardholders may borrow up to 8 e-books simultaneously for a 14-day loan period. Unlike print books, e-books are automatically returned on their due date, so late fees never accrue. However, if another patron has placed a hold on a title, you cannot renew that e-book. Card registration is free for all city residents, while non-residents may obtain an annual digital pass for $25.",
+    "choices": [
+      "다른 이용자가 예약(hold)을 걸어 둔 전자책은 대출 기간을 연장할 수 없다.",
+      "전자책을 반납 기한까지 반납하지 않으면 종이책과 동일한 연체료가 부과된다.",
+      "시 외곽 비거주자도 시 거주자와 마찬가지로 무료로 전자책 카드를 발급받을 수 있다.",
+      "등록 회원은 전자책을 최대 14권까지 8일간 동시에 대출할 수 있다."
+    ],
+    "answer": 0,
+    "summaryExp": "‘if another patron has placed a hold on a title, you cannot renew that e-book’와 첫 번째 선지가 정확히 일치합니다.",
+    "choiceExps": [
+      "O. 【세부 조건 일치】 타인의 예약(hold)이 있으면 연장(renew) 불가하다는 내용과 일치합니다.",
+      "X. 【내용 반대】 자동 반납되므로 연체료가 절대 발생하지 않는다(late fees never accrue)고 했습니다.",
+      "X. 【내용 반대】 비거주자(non-residents)는 연 25달러를 내야 합니다.",
+      "X. 【숫자 뒤바뀜】 최대 8권(up to 8 e-books)을 14일간(14-day) 대출할 수 있습니다."
+    ],
+    "theoryBox": "【실용독해 숫자·조건 함정 체크】\n• 숫자 바꿔치기(8권/14일 ↔ 14권/8일), 대상 바꿔치기(거주자 무료 vs 비거주자 유료)는 9급 실용독해의 가장 흔한 함정입니다."
+  },
+  {
+    "id": "ENG-51",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 주제 추론",
+    "stem": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Autonomous aerial drones used in forestry surveys differ fundamentally from tethered observation balloons. Whereas tethered balloons remain physically linked to a ground station and stream live video continuously through fiber-optic cables, autonomous forestry drones fly freely along pre-programmed GPS routes. Equipped with thermal cameras and LiDAR sensors, they scan dense canopy layers over remote mountain ridges where radio signals cannot reach. Rather than transmitting high-resolution footage in real time, these drones store all environmental data on internal solid-state drives until technicians download the files after landing.",
+    "choices": [
+      "cost comparisons between LiDAR sensors and thermal cameras",
+      "environmental hazards caused by tethered observation balloons",
+      "historical stages in the development of GPS navigation",
+      "key features and operational methods of autonomous forestry drones"
+    ],
+    "answer": 3,
+    "summaryExp": "자율 산림 조사 드론이 유선 기구와 달리 무선·사전 프로그래밍 비행, 열화상·라이다 탐지, 내부 저장 후 착륙 시 회수 방식으로 작동하는 특징과 메커니즘을 설명하는 글입니다.",
+    "choiceExps": [
+      "X. 【무근거】 센서 간 비용 비교는 다루지 않았습니다.",
+      "X. 【비교 대상 오독】 유선 기구는 대조 대상일 뿐 환경 유해성은 언급되지 않았습니다.",
+      "X. 【부분 과장】 GPS의 역사적 발전 단계는 글에 없습니다.",
+      "O. 【주제 정확 일치】 자율 산림 드론의 핵심 특징(독립 비행, 센서 탑재, 내부 저장)과 작동 원리를 포괄합니다."
+    ],
+    "theoryBox": "【대조형 과학·기술 지문 주제 찾기】\n• ‘Whereas A(비교대상) does X, B(주인공) does Y’ 구조에서 글의 주제는 항상 주인공 B의 특징과 작동 방식입니다!"
+  },
+  {
+    "id": "ENG-52",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 주제 추론",
+    "stem": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "To an untrained eye, all newborn leopard seals look nearly identical. Yet marine biologists studying 310 seal pups in Antarctica discovered that subtle differences in coat spotting patterns strongly predict early survival. Pups with larger, more evenly spaced dark blotches were 19 percent more likely to survive their first winter than those with tiny, clustered dots. Researchers suspect that bold, rounded markings may help young seals blend more effectively against broken sea ice when avoiding killer whales.",
+    "choices": [
+      "seasonal migration routes of killer whales in Antarctica",
+      "the link between coat marking patterns and survival rates in seal pups",
+      "difficulties in counting marine mammals in polar regions",
+      "the effect of rising ocean temperatures on seal diets"
+    ],
+    "answer": 1,
+    "summaryExp": "새끼 표범물범의 털 반점 패턴(크고 고른 반점 vs 작고 뭉친 점)이 초기 생존율과 밀접한 관련이 있음을 밝힌 연구를 소개하는 글입니다.",
+    "choiceExps": [
+      "X. 【부분 소재】 범고래는 포식자 예시로 잠깐 언급될 뿐 이동 경로가 주제가 아닙니다.",
+      "O. 【주제 일치】 반점 패턴과 새끼 물범 생존율 간의 상관관계(19% 차이)가 글의 핵심입니다.",
+      "X. 【무근거】 개체 수 집계 어려움은 언급되지 않았습니다.",
+      "X. 【무근거】 해수 온도나 먹이 변화는 글에 없습니다."
+    ],
+    "theoryBox": "【연구 결과형 지문 주제 공식】\n• `Researchers discovered / found that [X] strongly predicts [Y]` 문장이 곧 주제문입니다 → ‘the relationship/link between X and Y’!"
+  },
+  {
+    "id": "ENG-53",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 문장 삽입",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "[주어진 문장] Yet by reacting aggressively, they risk not only harming workplace trust but also losing valuable opportunities to improve through honest feedback.\n\nHandling workplace disagreements effectively is never simple. When tension builds, employees frequently fall into instinctive fight-or-flight habits—either confronting colleagues harshly or withdrawing altogether. ( ① ) The 'fight' pattern appears when individuals immediately brace for battle and try to dominate the debate. ( ② ) The 'flight' pattern, by contrast, involves sidestepping the dispute completely. ( ③ ) People swallow their frustration, hide objections, and pretend everything is fine. ( ④ ) Unfortunately, the underlying issue stays buried and eventually erupts into a far bigger crisis.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "주어진 문장의 ‘by reacting aggressively(공격적으로 반응함으로써)’는 ‘fight’ 패턴을 가리키므로, ‘fight’ 패턴을 설명한 문장 뒤이자 ‘flight’ 패턴이 시작되기 전인 ②에 들어가야 합니다.",
+    "choiceExps": [
+      "X. 【선행 내용 부족】 ① 앞에서는 아직 ‘fight’ 패턴이 구체적으로 설명되지 않았습니다.",
+      "O. 【지시·대조 연결 완벽】 ‘fight’ 패턴(논쟁 지배 시도) 설명 직후에 역접(‘Yet’)으로 그 부작용(신뢰 손상·피드백 상실)을 덧붙이고, 이어서 ‘by contrast’로 ‘flight’ 패턴으로 전환합니다.",
+      "X. 【주제 충돌】 ② 뒤부터는 ‘flight(회피)’ 패턴 설명이므로 공격적 반응 문장이 들어갈 수 없습니다.",
+      "X. 【흐름 단절】 ③~④는 회피 반응과 그 결과(‘Unfortunately, the underlying issue stays buried’)가 바로 이어져야 합니다."
+    ],
+    "theoryBox": "【문장 삽입 2대 단서: 지시어 + 대조 전환점】\n• ‘by reacting aggressively’ = fight 패턴의 부연!\n• ‘The flight pattern, by contrast’ = 주제가 바뀌는 경계선 → fight 부연은 반드시 경계선(②) 바로 앞에!"
+  },
+  {
+    "id": "ENG-54",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 문장 삽입",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "[주어진 문장] That divergence probably had far more to do with each school's funding and staffing than with whether students ate oatmeal in the morning.\n\nParents have long been told that eating a hearty breakfast guarantees better classroom behavior. ( ① ) Intuitively, that claim makes sense because hunger makes concentration difficult. ( ② ) Yet despite decades of surveys, education researchers have struggled to prove that breakfast itself directly improves conduct. ( ③ ) One large-scale study of middle schools revealed a puzzling split: after free breakfast programs began, classroom behavior improved in some schools but actually worsened in others. ( ④ ) Pupils attending well-resourced schools consistently behaved better regardless of what they ate before class.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "주어진 문장의 ‘That divergence(그러한 엇갈린 차이)’는 앞 문장의 ‘어떤 학교는 행동이 좋아지고 어떤 학교는 나빠진 현상(puzzling split)’을 받으며, 뒤 문장의 ‘well-resourced schools’로 이어지므로 ④가 정확합니다.",
+    "choiceExps": [
+      "X. 【지시 대상 부재】 ① 앞에는 ‘divergence(차이·분화)’에 해당하는 내용이 없습니다.",
+      "X. 【지시 대상 부재】 ② 앞에는 직관적 타당성만 언급되어 있습니다.",
+      "X. 【지시 대상 부재】 ③ 뒤에서야 비로소 ‘puzzling split’이 소개됩니다.",
+      "O. 【앞뒤 꼬리물기 완벽】 ‘puzzling split’ → ‘That divergence’ + ‘funding and staffing’ → ‘well-resourced schools’로 앞뒤가 빈틈없이 맞물립니다."
+    ],
+    "theoryBox": "【문장 삽입 ‘지시명사(That + 명사)’ 공식】\n• `That divergence / This gap / Such a shift`가 보이면 본문에서 그 동의어(`puzzling split`)를 찾으세요. 정답은 무조건 그 동의어 문장 바로 다음 자리입니다!"
+  },
+  {
+    "id": "ENG-55",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 무관한 문장",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Young professionals who entered the labor market after 2020 are reshaping traditional ideas about career success. ① Having witnessed corporate layoffs and widespread burnout, many of them view executive ladders with skepticism. ② One striking trend is 'deliberate unbossing,' in which younger employees intentionally turn down middle-management promotions. ③ Driven by a fierce ambition to oversee large teams, these young workers eagerly compete for supervisory titles at any cost. ④ In a recent workplace survey, over half of respondents in their twenties stated that they prefer specialist roles over managing staff. Clearly, a new generation is redefining fulfillment outside conventional hierarchy.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "summaryExp": "글 전체는 젊은 직장인들이 관리직 승진을 의도적으로 피하는(‘deliberate unbossing’) 경향을 설명하는데, ③은 관리직 타이틀을 얻기 위해 치열하게 경쟁한다고 정반대 내용을 서술하여 흐름에서 벗어납니다.",
+    "choiceExps": [
+      "X. 【배경 설명】 정리해고와 번아웃 목격이라는 냉소적 태도의 배경으로 자연스럽습니다.",
+      "X. 【핵심 주제 도입】 ‘deliberate unbossing(의도적 관리직 회피)’ 개념을 도입합니다.",
+      "O. 【흐름 이탈(주제 정반대)】 관리직을 피한다는 글의 요지와 정면으로 충돌하는 문장입니다.",
+      "X. 【근거 제시】 20대 응답자 절반 이상이 관리직보다 전문가 직무를 선호한다는 설문으로 ②를 뒷받침합니다."
+    ],
+    "theoryBox": "【무관한 문장 2대 출제 유형】\n1. 정반대 논지 끼워 넣기 (관리직 회피 글에 관리직 열망 문장).\n2. 소재만 비슷하고 논점 이탈 (영화 교육론 글에 특정 영화 줄거리 소개)."
+  },
+  {
+    "id": "ENG-56",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 무관한 문장",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Documentaries, much like classic novels, serve as versatile tools in modern classrooms. ① On a foundational level, English-language documentaries help students expand practical listening skills and natural vocabulary. ② Meanwhile, the award-winning documentary Ocean Echoes won three international cinematography prizes last winter. ③ On a deeper level, however, films act as analytical lenses through which learners examine complex cultural, political, and economic realities. ④ Many critically acclaimed films therefore offer rich material for content-based classes exploring history and social justice.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "다큐멘터리의 교육적 활용을 ‘기초 수준(① 언어 학습)’과 ‘심화 수준(③·④ 사회·문화·역사 탐구)’으로 나누어 설명하는 글인데, ②는 특정 작품의 촬영상 수상 소식만 언급해 흐름을 끊습니다.",
+    "choiceExps": [
+      "X. 【1단계 활용】 기초 수준(언어 학습 도구)을 제시합니다.",
+      "O. 【흐름 이탈】 특정 다큐멘터리의 수상 경력은 교육적 활용 수준 대비와 무관하며 ①과 ③의 연결을 방해합니다.",
+      "X. 【2단계 활용】 ‘On a deeper level, however’로 ①과 정확히 대조됩니다.",
+      "X. 【2단계 구체화】 ③의 심화 활용을 역사·사회정의 교과 연계로 구체화합니다."
+    ],
+    "theoryBox": "【대비 구조(‘On a simpler level ~ / On a deeper level ~’) 활용】\n• 두 단계를 나란히 대비시키는 글에서 그 사이에 뜬금없는 고유명사 사례나 수상 경력이 끼어들면 100% 무관한 문장입니다!"
+  },
+  {
+    "id": "ENG-57",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Consider what happens inside your head when you focus on an everyday task such as assembling a bookshelf.\n\n(A) This network encompasses regions responsible for executive control—namely, planning steps in order and suppressing distractions.\n(B) The instant you glance at the instruction manual, multiple brain areas, collectively known as the cognitive control network, coordinate their activity.\n(C) Working together, these regions construct a mental blueprint of the task by combining external cues, like the wooden panels in front of you, with internal knowledge stored in memory.",
+    "choices": [
+      "(A) - (B) - (C)",
+      "(B) - (C) - (A)",
+      "(C) - (A) - (B)",
+      "(B) - (A) - (C)"
+    ],
+    "answer": 3,
+    "summaryExp": "(B)에서 ‘the cognitive control network’를 처음 소개 → (A)에서 ‘This network’와 실행 제어 영역(regions)을 설명 → (C)에서 ‘these regions’가 함께 정신 청사진을 만든다고 마무리하므로 (B)-(A)-(C)가 정확합니다.",
+    "choiceExps": [
+      "X. 【선행사 부재】 (A)의 ‘This network’가 주어진 글에 등장하지 않았습니다.",
+      "X. 【지시어 역전】 (C) 뒤에 (A)가 오면 ‘This network’가 너무 멀어지고 흐름이 끊깁니다.",
+      "X. 【선행사 부재】 (C)의 ‘these regions’가 가리킬 뇌 영역이 주어진 글에 없습니다.",
+      "O. 【명사 → 지시어 연쇄】 (B) ‘the cognitive control network’ → (A) ‘This network’ + ‘regions’ → (C) ‘Working together, these regions’가 완벽하게 연결됩니다."
+    ],
+    "theoryBox": "【글의 순서 10초 공식: 관사(a/the) → 지시어(This/These)】\n• 처음 등장하는 개념(cognitive control network)이 반드시 먼저 나오고, `This network` / `these regions`가 그 뒤를 잇습니다!"
+  },
+  {
+    "id": "ENG-58",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Faced with rapid demographic shifts and mounting demands for instructional innovation, school districts are searching for sustainable ways to maintain educational quality.\n\n(A) By helping educators deepen their understanding of student learning and curriculum design, districts can strengthen classroom outcomes and counter looming teacher shortages driven by retirements.\n(B) Administrators should then distribute this documented expertise systematically to incoming teachers so that high instructional standards endure.\n(C) To weather these shortages, however, schools must capture veteran teachers' tacit classroom wisdom before they retire. Effective succession planning is therefore vital to preserve this institutional knowledge.",
+    "choices": [
+      "(A) - (B) - (C)",
+      "(A) - (C) - (B)",
+      "(B) - (C) - (A)",
+      "(C) - (A) - (B)"
+    ],
+    "answer": 1,
+    "summaryExp": "(A)에서 ‘looming teacher shortages’를 도입 → (C)에서 ‘these shortages’를 받아 베테랑 교사의 지식 보존(‘this institutional knowledge’)을 강조 → (B)에서 ‘then’과 ‘this documented expertise’로 신규 교사에게 전달하는 마지막 단계를 제시하므로 (A)-(C)-(B)입니다.",
+    "choiceExps": [
+      "X. 【선행사 부재】 (B)의 ‘this documented expertise’는 (C)에서 기록·보존한 지식을 가리키므로 (C)보다 앞에 올 수 없습니다.",
+      "O. 【꼬리물기 완벽】 (A) ‘looming teacher shortages’ → (C) ‘these shortages’ + ‘capture knowledge’ → (B) ‘then distribute this documented expertise’.",
+      "X. 【도입 부적절】 (B)는 ‘then’으로 이어지는 후속 단계이므로 첫 문단이 될 수 없습니다.",
+      "X. 【선행사 부재】 (C)의 ‘these shortages’는 (A)에서 먼저 언급되어야 합니다."
+    ],
+    "theoryBox": "【글의 순서 이중 고리 체크】\n• 고리 1: `teacher shortages`(A) → `these shortages`(C).\n• 고리 2: `capture knowledge`(C) → `then distribute this documented expertise`(B)."
+  },
+  {
+    "id": "ENG-59",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Although algorithmic tools promise remarkable speed and precision in medical triage and credit scoring, public unease persists. Why do people trust a mechanical watch or an elevator more readily than an advanced neural network? Human trust depends heavily on intelligibility. With conventional machines, cause and effect feel transparent: flip a switch, and a circuit closes. Many deep-learning models, however, function as opaque black boxes—data goes in, and a verdict comes out, while the reasoning in between remains __________. When citizens cannot inspect how a decision was reached, they naturally feel powerless and skeptical.",
+    "choices": [
+      "predictable",
+      "transparent",
+      "concealed",
+      "measurable"
+    ],
+    "answer": 2,
+    "summaryExp": "전통 기계의 투명한 인과관계와 달리 딥러닝 모델은 불투명한 ‘블랙박스’처럼 작동해 중간 추론 과정이 ‘숨겨져(concealed)’ 있기 때문에 사람들이 검증하지 못하고 불신한다는 흐름입니다.",
+    "choiceExps": [
+      "X. 【predictable: 예측 가능한】 불투명하고 이해 불가하다는 논지와 반대입니다.",
+      "X. 【transparent: 투명한】 전통 기계의 특징으로 블랙박스와 정반대입니다.",
+      "O. 【concealed: 숨겨진, 감춰진(= hidden)】 ‘opaque black boxes’ 및 ‘cannot inspect how a decision was reached’와 완벽히 호응합니다.",
+      "X. 【measurable: 측정 가능한】 내부 논리가 보이지 않는다는 문맥과 무관합니다."
+    ],
+    "theoryBox": "【빈칸 추론 재진술(Paraphrasing) 공식】\n• 본문 단서: `opaque black boxes` + `cannot inspect` → 빈칸 정답: `concealed / hidden / invisible`!"
+  },
+  {
+    "id": "ENG-60",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 국가직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론(주제문)",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "_______________________________________________. When we accelerate our pace on complex analytical tasks, our error rate almost inevitably climbs; conversely, achieving near-perfect accuracy demands sacrificing speed. Similarly, when a vibrant startup grows into a multinational corporation, it gains market power yet loses the informal agility that fueled its early breakthroughs. Even human evolution reflects this rule: our remarkably large brains grant unmatched intelligence, but passing through a narrow birth canal forces human infants to be born unusually helpless for years.",
+    "choices": [
+      "Technological innovation eliminates biological constraints",
+      "Steady effort always overcomes natural limitations",
+      "Small organizational habits determine long-term happiness",
+      "Every significant advantage usually comes with a trade-off"
+    ],
+    "answer": 3,
+    "summaryExp": "속도↑↔정확성↓, 기업 성장↔초기 민첩성 상실, 큰 뇌(지능)↔긴 무력한 유아기라는 세 가지 예시가 모두 ‘모든 이점에는 대가(맞교환·trade-off)가 따른다’는 일반 원리를 뒷받침합니다.",
+    "choiceExps": [
+      "X. 【무근거】 기술 혁신이 생물학적 제약을 없앤다는 내용은 없습니다.",
+      "X. 【논점 이탈】 노력으로 한계를 극복한다는 이야기가 아닙니다.",
+      "X. 【부분 왜곡】 행복이나 습관의 이야기가 아닙니다.",
+      "O. 【3대 예시의 공통 상위 명제】 속도-정확성, 규모-민첩성, 지능-유아기 무력함 모두 이익과 대가의 trade-off를 보여 줍니다."
+    ],
+    "theoryBox": "【첫 문장 빈칸 추론 풀이 공식】\n• 첫 문장이 빈칸이고 뒤에 `Similarly / Even`으로 3가지 예시가 나열되면, 3개 예시의 공통 분모(A를 얻으면 B를 잃는다 = trade-off / cost)를 고르세요!"
+  },
+  {
+    "id": "ENG-61",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Controlled laboratory studies now show that we filter even basic sensory perceptions such as color through ______________________________. Languages divide the continuous spectrum of light in strikingly different ways: Russian speakers, for instance, use two mandatory, separate words for light blue and dark blue, whereas English groups both under 'blue.' Experiments demonstrate that Russian speakers distinguish shades across that linguistic boundary significantly faster than English speakers do. Thus, the categories embedded in our native speech subtly train our visual system to amplify contrasts that our vocabulary labels as distinct.",
+    "choices": [
+      "the physical intensity of ambient sunlight",
+      "the conceptual lens of our native language",
+      "genetic variations in human retinal cells",
+      "universal aesthetic rules shared by all painters"
+    ],
+    "answer": 1,
+    "summaryExp": "러시아어와 영어의 청색 어휘 구분 차이가 실제 색조 구별 속도에 영향을 준다는 실험을 통해, 우리가 ‘모국어의 개념적 렌즈’를 통해 색을 지각한다는 언어상대성 논지를 전개합니다.",
+    "choiceExps": [
+      "X. 【물리적 요인 무관】 주변 햇빛의 세기는 글의 실험 변수가 아닙니다.",
+      "O. 【핵심 재진술】 마지막 문장의 ‘categories embedded in our native speech subtly train our visual system’과 정확히 일치합니다.",
+      "X. 【유전적 요인 무관】 망막 세포 유전 차이는 언급되지 않았습니다.",
+      "X. 【반대 논지】 보편적 미학 규칙이 아니라 언어별 차이를 강조합니다."
+    ],
+    "theoryBox": "【수미상관 빈칸 풀이 공식】\n• 첫 문장 빈칸의 정답은 마지막 문장(`Thus / Therefore`)에 다른 단어(Paraphrase)로 거의 그대로 적혀 있습니다!"
+  },
+  {
+    "id": "ENG-62",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2026 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Ordinary citizens place considerable trust in scientific consensus not because they have personally replicated every experiment, but because they recognize how scientific claims are built. Dedicated researchers go out into the world, carefully measure phenomena, record their findings transparently, and subject them to rigorous testing. Science earns its authority precisely because its conclusions rest on ______________, rather than on unquestioned dogma or private hunches.",
+    "choices": [
+      "unverified speculation",
+      "mystical intuition",
+      "empirical observation",
+      "artistic inspiration"
+    ],
+    "answer": 2,
+    "summaryExp": "연구자들이 현상을 정밀 측정하고 투명하게 기록·검증하며, 맹목적 교조(dogma)나 개인적 직감(hunches)과 대비되는 근거이므로 ‘경험적 관찰(empirical observation)’이 정답입니다.",
+    "choiceExps": [
+      "X. 【unverified speculation: 검증되지 않은 추측】 과학적 검증과 정반대입니다.",
+      "X. 【mystical intuition: 신비적 직관】 ‘private hunches’ 쪽에 해당해 반대입니다.",
+      "O. 【empirical observation: 경험적 관찰】 ‘measure phenomena, record findings’ 및 ‘rather than dogma or hunches’와 완벽히 대응합니다.",
+      "X. 【artistic inspiration: 예술적 영감】 과학적 권위의 근거와 무관합니다."
+    ],
+    "theoryBox": "【‘rather than B’ 대조 구조 활용】\n• `rest on [빈칸], rather than on dogma or hunches` → 빈칸은 무조건 ‘교조·직감’의 정반대 개념인 ‘경험·관찰(empirical observation)’!"
+  },
+  {
+    "id": "ENG-63",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 면접 후속 이메일",
+    "stem": "다음 이메일의 목적으로 가장 적절한 것은?",
+    "passage": "To: hr.manager@brighttech.com\nFrom: j.han@mail.com\nSubject: Follow-up on Administrative Analyst Interview\n\nDear Ms. Foster,\nThank you again for taking the time to interview me last Tuesday. Learning about your department's upcoming digital workflow initiative made me even more enthusiastic about the Administrative Analyst role.\nI am writing to check whether there have been any updates regarding my application status. Any details you could share about your expected decision timeline or next steps would be greatly appreciated. Please let me know if you require any additional references.\nWarm regards,\nJisoo Han",
+    "choices": [
+      "to ask for detailed brochures about the company's products",
+      "to request a change of date for an upcoming job interview",
+      "to withdraw an application due to another job offer",
+      "to inquire about the current status and timeline of a hiring decision"
+    ],
+    "answer": 3,
+    "summaryExp": "지난주 면접에 감사한 뒤 ‘지원 상태 업데이트와 채용 결정 일정(decision timeline)’을 문의하는 후속 이메일입니다.",
+    "choiceExps": [
+      "X. 【무근거】 제품 브로슈어 요청은 없습니다.",
+      "X. 【시점 오류】 면접은 이미 지난 화요일(last Tuesday)에 끝났습니다.",
+      "X. 【내용 반대】 직무에 더욱 열의를 느낀다고 했습니다.",
+      "O. 【목적 일치】 ‘check whether there have been any updates regarding my application status’ 및 ‘decision timeline’과 정확히 일치합니다."
+    ],
+    "theoryBox": "【채용·비즈니스 이메일 핵심 표현】\n• follow up on ~ (~의 후속 진행을 확인하다) / application status(지원 현황) / decision timeline(결정 일정)."
+  },
+  {
+    "id": "ENG-64",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 어휘 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Because the new strain of avian influenza spreads rapidly across migratory bird populations, health authorities warn that it will be extremely difficult to __________ the outbreak once it reaches coastal wetlands.",
+    "choices": [
+      "proliferate",
+      "contain",
+      "nourish",
+      "provoke"
+    ],
+    "answer": 1,
+    "summaryExp": "신종 조류인플루엔자가 철새를 통해 빠르게 퍼지므로, 해안 습지에 도달한 뒤에는 발병 확산을 ‘억제·봉쇄하기(contain)’ 매우 어려울 것이라는 문맥입니다.",
+    "choiceExps": [
+      "X. 【proliferate: 급증하다, 확산되다】 빨리 퍼지기 때문에 ‘확산하기 어렵다’가 되어 논리가 뒤집힙니다.",
+      "O. 【contain: (전염병·화재 등을) 봉쇄하다, 억제하다】 빠른 확산 때문에 통제·봉쇄가 어렵다는 논리에 정확히 맞습니다.",
+      "X. 【nourish: 영양을 공급하다】 전염병 발병(outbreak)과 어울리지 않습니다.",
+      "X. 【provoke: 유발하다, 자극하다】 방역 당국의 목적과 반대입니다."
+    ],
+    "theoryBox": "【보건·재난 지문 필수 동사 ‘contain’】\n• contain = ① 포함하다 ② (전염병·산불·위기를) 억제·봉쇄하다 (= curb, control)."
+  },
+  {
+    "id": "ENG-65",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · so/such ~ that 구문과 관계사",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "The invention of the printing press was ① such a transformative force ② that it reshaped literacy across Europe within a single century. Johannes Gutenberg, ③ whom the historic press owes its fame, never imagined how profoundly his workshop ④ would alter human knowledge.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "summaryExp": "‘owe A to B(A를 B에게 빚지다/덕분이다)’ 구문에서 전치사 ‘to’의 목적어가 빠져 있으므로 ③ ‘whom’을 ‘to whom’으로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【such + a + 형용사 + 명사】 ‘such a transformative force’는 어순이 완벽합니다.",
+      "X. 【결과 접속사 that】 ‘such ~ that(너무 ~해서 …하다)’ 구문의 짝으로 옳습니다.",
+      "O. 【전치사 + 관계대명사 누락】 ‘the historic press owes its fame to Gutenberg’이므로 ‘to whom’이 와야 합니다(‘whom’만 쓰면 전치사 누락 비문).",
+      "X. 【시제 일치】 과거 주절(‘never imagined’)에 맞춘 과거시제 조동사 ‘would alter’는 옳습니다."
+    ],
+    "theoryBox": "【such vs so 어순 + 전치사+whom 공식】\n• `such + a/an + 형 + 명 + that` vs `so + 형 + a/an + 명 + that`.\n• 관계절 안에 주어·목적어가 다 있는데 동사가 `owe A to B`처럼 전치사를 필요로 하면 반드시 `to whom`!"
+  },
+  {
+    "id": "ENG-66",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 요지 추론",
+    "stem": "다음 글의 요지로 가장 적절한 것은?",
+    "passage": "When organizations evaluate new employees, they often obsess over technical credentials while treating communication and empathy as minor extras. Yet longitudinal studies of high-performing public teams reveal the opposite pattern: technical gaps can usually be closed within months through structured training, whereas chronic inability to listen, coordinate, or resolve friction steadily erodes team productivity. Hiring managers who prioritize collaborative character alongside baseline competence build far more resilient departments over time.",
+    "choices": [
+      "공공 부문 팀의 생산성은 개인의 전문 자격증 개수에 정비례하여 결정된다.",
+      "신규 직원의 기술적 부족함은 체계적인 사내 연수로도 좀처럼 해결되기 어렵다.",
+      "조직의 장기적 성과를 위해서는 직무 역량뿐 아니라 소통·협업 태도를 중시해 인재를 선발해야 한다.",
+      "채용 과정에서는 지원자의 직무 기초 역량보다 성격 검사 결과만을 유일한 기준으로 삼아야 한다."
+    ],
+    "answer": 2,
+    "summaryExp": "기술적 공백은 훈련으로 메울 수 있지만 소통·협업 능력 부족은 팀 생산성을 지속적으로 갉아먹으므로, 기초 역량과 함께 협업적 인성을 중시해 선발해야 한다는 것이 요지입니다.",
+    "choiceExps": [
+      "X. 【본문 반대】 자격증 집착의 한계를 지적하는 글입니다.",
+      "X. 【본문 반대】 기술적 공백은 ‘보통 몇 달 안에 체계적 훈련으로 메울 수 있다’고 했습니다.",
+      "O. 【요지 정확 일치】 마지막 문장(‘prioritize collaborative character alongside baseline competence’)을 정확히 반영했습니다.",
+      "X. 【극단적 과장】 ‘alongside baseline competence(기초 역량과 함께)’라고 했으므로 성격만 유일 기준으로 삼으라는 것은 과장입니다."
+    ],
+    "theoryBox": "【요지 추론 오답 소거 기준】\n• 본문이 `A alongside B(B와 함께 A도)`라고 균형을 잡았는데 선지가 ‘A만을 유일한 기준으로’라고 극단화하면 오답입니다!"
+  },
+  {
+    "id": "ENG-67",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 제목 추론",
+    "stem": "다음 글의 제목으로 가장 적절한 것은?",
+    "passage": "Why do city parks feel noticeably cooler on scorching summer afternoons than concrete plazas just two blocks away? The answer lies in a dual natural cooling mechanism. First, broad tree canopies cast shade that blocks direct solar radiation from heating asphalt surfaces. Second, trees release water vapor through microscopic leaf pores in a process called evapotranspiration, which absorbs surrounding heat energy as liquid water turns into gas. Together, urban forests can lower local air temperatures by up to 4 degrees Celsius without consuming a single watt of electricity.",
+    "choices": [
+      "How Global Warming Slows Leaf Photosynthesis",
+      "Why Concrete Plazas Outlast Traditional City Parks",
+      "The Hidden Electricity Costs of Maintaining Urban Forests",
+      "Nature's Air Conditioners: How Urban Trees Cool Cities"
+    ],
+    "answer": 3,
+    "summaryExp": "도시 공원의 나무가 그늘(태양 복사 차단)과 증발산 작용이라는 이중 메커니즘으로 전기 없이 도시 기온을 낮추는 원리를 설명하는 글입니다.",
+    "choiceExps": [
+      "X. 【논점 이탈】 지구온난화의 광합성 저해는 다루지 않았습니다.",
+      "X. 【무근거】 콘크리트 광장의 내구성은 글에 없습니다.",
+      "X. 【본문 반대】 ‘without consuming a single watt of electricity’와 반대입니다.",
+      "O. 【제목 적중】 도시 나무가 도시를 식히는 자연 냉방 원리를 간결하고 정확하게 담았습니다."
+    ],
+    "theoryBox": "【제목 추론 핵심 체크】\n• 글 첫 문장의 질문(`Why do city parks feel cooler?`)과 본론의 대답(`dual natural cooling mechanism of trees`)을 합치면 제목이 바로 완성됩니다!"
+  },
+  {
+    "id": "ENG-68",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "TOEIC·2026 9급 실용독해 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 사내 공지문 세부정보",
+    "stem": "다음 사내 공지문의 내용과 일치하지 않는 것은?",
+    "passage": "MEMORANDUM\nTo: All Regional Office Staff\nFrom: Facilities Management\nDate: October 12, 2026\nSubject: Scheduled Server Maintenance & Building Access\n\nPlease be advised that our central IT servers will undergo mandatory security upgrades this Saturday, October 17, from 8:00 a.m. to 2:00 p.m. During this six-hour window, internal email and document portals will be offline. Staff members needing access to physical files may enter the building using their employee ID cards, though the main cafeteria will remain closed. All digital systems are expected to resume full operation by 2:30 p.m.",
+    "choices": [
+      "서버 점검이 진행되는 토요일 오전 중에도 구내식당은 정상 운영된다.",
+      "토요일 오전 8시부터 오후 2시까지 사내 이메일과 문서 포털 접속이 중단된다.",
+      "종이 서류가 필요한 직원은 사원증을 이용해 건물에 출입할 수 있다.",
+      "모든 전산 시스템은 토요일 오후 2시 30분까지 정상 가동될 예정이다."
+    ],
+    "answer": 0,
+    "summaryExp": "‘though the main cafeteria will remain closed’라고 명시되어 있으므로 구내식당이 정상 운영된다는 ①은 불일치합니다.",
+    "choiceExps": [
+      "O. 【불일치 적중】 구내식당은 문을 닫는다(remain closed)고 명시되어 있습니다.",
+      "X. 【일치】 ‘8:00 a.m. to 2:00 p.m. ... internal email and document portals will be offline’과 일치합니다.",
+      "X. 【일치】 ‘may enter the building using their employee ID cards’와 일치합니다.",
+      "X. 【일치】 ‘resume full operation by 2:30 p.m.’과 일치합니다."
+    ],
+    "theoryBox": "【TOEIC형 사내 공지문 속독 포인트】\n• `though / however / except` 뒤에 나오는 부수적 제한 사항(식당 휴무, 주차장 폐쇄 등)이 단골 정답 포인트입니다!"
+  },
+  {
+    "id": "ENG-69",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 요약문 완성",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A)와 (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Many students believe that highlighting key sentences while rereading a textbook repeatedly is the safest way to master exam material. Cognitive scientists, however, point out that rereading creates a deceptive sense of familiarity rather than durable retention. By contrast, when learners close the book and force themselves to recall concepts from scratch through practice quizzes, the mental effort required to retrieve information strengthens neural pathways and yields far superior long-term recall.\n\n[요약문] While repeated rereading often produces only superficial (A)__________, active retrieval practice enhances lasting memory by requiring greater mental (B)__________.",
+    "choices": [
+      "(A) familiarity — (B) effort",
+      "(A) accuracy — (B) speed",
+      "(A) fatigue — (B) repetition",
+      "(A) confusion — (B) convenience"
+    ],
+    "answer": 0,
+    "summaryExp": "반복 읽기는 피상적 ‘친숙감(familiarity)’만 만들고, 능동적 인출 연습은 더 큰 정신적 ‘노력(effort)’을 요구함으로써 장기 기억을 강화한다는 내용입니다.",
+    "choiceExps": [
+      "O. 【핵심어 정확 대응】 (A) ‘deceptive sense of familiarity’ → ‘superficial familiarity’, (B) ‘mental effort required to retrieve’ → ‘greater mental effort’.",
+      "X. 【무관】 정확성·속도 대비가 아닙니다.",
+      "X. 【왜곡】 피로와 반복이 핵심이 아닙니다.",
+      "X. 【반대】 편의성(convenience)이 아니라 의도적 노력(effort)이 기억을 강화합니다."
+    ],
+    "theoryBox": "【요약문 완성 15초 풀이법】\n• 요약문의 `While [A], [B]` 구조는 본문의 `However / By contrast` 양쪽 핵심 명사를 그대로 치환한 것입니다."
+  },
+  {
+    "id": "ENG-70",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "독해 · 함축 의미 추론",
+    "stem": "밑줄 친 ‘build a glass wall around their own expertise’가 다음 글에서 의미하는 바로 가장 적절한 것은?",
+    "passage": "Specialized jargon originally develops to let experts communicate complex ideas with precision. Yet when public officials rely heavily on obscure acronyms and technical terms in citizen briefings, they unintentionally build a glass wall around their own expertise. Citizens can see that a policy exists on the other side, but they cannot touch it, question it, or participate meaningfully in shaping it. Translating policy into plain language is therefore not a dilution of professionalism; it is the foundation of democratic accountability.",
+    "choices": [
+      "make policy information visible yet inaccessible to ordinary citizens through complex jargon",
+      "protect confidential government databases from external cyberattacks",
+      "share transparent administrative data openly so citizens can co-design policies",
+      "simplify technical manuals so newly hired officers can learn faster"
+    ],
+    "answer": 0,
+    "summaryExp": "유리벽(glass wall)은 ‘건너편 정책이 보이기는 하지만 만지거나 질문하고 참여할 수는 없게 만드는 상태’이므로, 어려운 전문용어로 인해 일반 시민이 정책에 실질적으로 접근·참여하지 못하게 막는다는 ①이 정확합니다.",
+    "choiceExps": [
+      "O. 【은유 정확 해독】 바로 다음 문장(‘see that a policy exists ~ but cannot touch it, question it, or participate’)이 유리벽 은유의 정확한 풀이입니다.",
+      "X. 【논점 이탈】 사이버 보안 이야기가 아닙니다.",
+      "X. 【정반대】 유리벽은 투명한 참여가 아니라 참여를 가로막는 장벽을 뜻합니다.",
+      "X. 【대상 오류】 신규 직원 매뉴얼이 아니라 일반 시민 대상 정책 브리핑입니다."
+    ],
+    "theoryBox": "【함축 의미 추론 100% 적중 공식】\n• 밑줄 친 비유/은유 표현 바로 ‘뒷문장’에 필자가 스스로 친절하게 풀어 쓴 직설적 설명이 반드시 붙어 있습니다!"
+  },
+  {
+    "id": "ENG-71",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Public libraries have quietly outgrown their traditional image as silent warehouses of printed books. Today, a typical neighborhood branch hosts coding workshops for teenagers, provides free high-speed internet for job seekers, and offers cooling shelters during summer heat waves. Rather than becoming obsolete in the digital age, libraries have survived precisely by reinventing themselves as __________.",
+    "choices": [
+      "multifunctional community hubs",
+      "exclusive archives for rare manuscripts",
+      "profit-driven retail bookstores",
+      "strictly silent exam halls"
+    ],
+    "answer": 0,
+    "summaryExp": "코딩 워크숍, 구직자 무료 인터넷, 폭염 쉼터 등 다양한 역할을 수행하며 살아남았으므로 ‘다기능 지역사회 거점(multifunctional community hubs)’이 정답입니다.",
+    "choiceExps": [
+      "O. 【포괄적 요약】 책 창고를 넘어 교육·취업·복지 공간으로 진화한 모습을 정확히 포괄합니다.",
+      "X. 【정반대】 폐쇄적 희귀본 보관소와는 반대 방향입니다.",
+      "X. 【무근거】 영리 서점이 아닙니다.",
+      "X. 【전통 이미지 반복】 글 첫 문장에서 이미 벗어났다고 한 ‘조용한 공간’입니다."
+    ],
+    "theoryBox": "【‘outgrow A → reinvent as B’ 구조】\n• 전통적 이미지(A: silent warehouses of books)와 대비되는 새 정체성(B: multifunctional community hubs)을 고르세요."
+  },
+  {
+    "id": "ENG-72",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 문장 삽입",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "[주어진 문장] However, when the same deadline is broken into smaller weekly milestones, students experience steady progress and far less anxiety.\n\nProcrastination among college students is rarely a simple matter of laziness. ( ① ) Psychologists have found that people tend to delay tasks when a project feels overwhelmingly vague or emotionally intimidating. ( ② ) Faced with a single massive term paper due three months away, many learners freeze and turn to short-term distractions instead. ( ③ ) Checking off each manageable step triggers small bursts of confidence that keep momentum alive. ( ④ ) Consequently, structured intermediate goals are one of the most effective remedies for chronic delay.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "summaryExp": "주어진 문장의 ‘the same deadline’은 ② 뒤의 ‘single massive term paper due three months away’를 받으며, ‘smaller weekly milestones’는 ③ 뒤의 ‘each manageable step’으로 이어지므로 ③이 정확합니다.",
+    "choiceExps": [
+      "X. 【선행사 부재】 ① 앞에는 ‘deadline’이 아직 언급되지 않았습니다.",
+      "X. 【선행사 부재】 ② 뒤 문장에서야 ‘due three months away’가 등장합니다.",
+      "O. 【앞뒤 지시어 완벽 연결】 ‘due three months away’ → ‘the same deadline + weekly milestones’ → ‘each manageable step’.",
+      "X. 【순서 역전】 ‘each manageable step’이 먼저 나오고 나서 ‘weekly milestones’가 나올 수 없습니다."
+    ],
+    "theoryBox": "【문장 삽입 이중 연결 확인】\n• 앞 연결: `due three months away` ↔ `the same deadline`.\n• 뒤 연결: `weekly milestones` ↔ `each manageable step`."
+  },
+  {
+    "id": "ENG-73",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In many coastal cities, streetlights have traditionally emitted bright blue-white LED light throughout the night.\n\n(A) To address this ecological disruption without compromising pedestrian safety, several municipalities have switched to warm amber fixtures aimed strictly downward.\n(B) Although these cool-toned lamps save electricity, marine ecologists discovered that their glare disorients newly hatched sea turtles, pulling them inland toward busy roads instead of the ocean.\n(C) Early monitoring shows that this simple adjustment sharply reduces turtle misorientation while preserving clear visibility along sidewalks.",
+    "choices": [
+      "(B) - (A) - (C)",
+      "(B) - (C) - (A)",
+      "(A) - (B) - (C)",
+      "(C) - (A) - (B)"
+    ],
+    "answer": 0,
+    "summaryExp": "(B)에서 ‘these cool-toned lamps’의 생태계 부작용(바다거북 방향 상실) 제시 → (A)에서 ‘this ecological disruption’ 해결책(따뜻한 호박색 하향 조명) 도입 → (C)에서 ‘this simple adjustment’의 긍정적 모니터링 결과 제시 순인 (B)-(A)-(C)가 완벽합니다.",
+    "choiceExps": [
+      "O. 【문제(B) → 해결책(A) → 효과(C)】 ‘these cool-toned lamps’(B) → ‘this ecological disruption’(A) → ‘this simple adjustment’(C)로 3단 연결이 완벽합니다.",
+      "X. 【인과 역전】 해결책(A)이 나오기도 전에 ‘this simple adjustment’(C)가 올 수 없습니다.",
+      "X. 【선행사 부재】 (A)의 ‘this ecological disruption’이 주어진 글에 없습니다.",
+      "X. 【선행사 부재】 (C)로 시작할 수 없습니다."
+    ],
+    "theoryBox": "【PSAT·수능형 순서 정석: 현상 → 문제(B) → 해결책(A) → 검증(C)】\n• `this ecological disruption` = 문제 다음 / `this simple adjustment` = 해결책 다음!"
+  },
+  {
+    "id": "ENG-74",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "하",
+    "unit": "어휘 · 문맥 동의어",
+    "stem": "밑줄 친 단어 ‘mitigate’와 문맥상 의미가 가장 가까운 것은?",
+    "passage": "Expanding urban wetlands and permeable sidewalks can significantly mitigate flash-flood damage during sudden summer downpours.",
+    "choices": [
+      "alleviate",
+      "intensify",
+      "neglect",
+      "trigger"
+    ],
+    "answer": 0,
+    "summaryExp": "도시 습지와 투수성 보도 확장이 폭우 시 침수 피해를 ‘완화하다(mitigate)’라는 뜻이므로 ‘alleviate’가 가장 가깝습니다.",
+    "choiceExps": [
+      "O. 【mitigate = alleviate / ease / lessen】 피해·고통·위험을 완화하다, 경감하다.",
+      "X. 【intensify: 심화시키다, 강화하다】 반의어입니다.",
+      "X. 【neglect: 방치하다, 소홀히 하다】 문맥과 무관합니다.",
+      "X. 【trigger: 촉발하다, 일으키다】 문맥과 반대입니다."
+    ],
+    "theoryBox": "【공무원 1순위 ‘완화하다’ 동의어 묶음】\n• mitigate = alleviate = ease = relieve = assuage (↔ aggravate / exacerbate / intensify)."
+  },
+  {
+    "id": "ENG-75",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "독해 · 추론(내용 일치·추론)",
+    "stem": "다음 글의 내용과 일치하며 타당하게 추론할 수 있는 것은?",
+    "passage": "For decades, noise-canceling headphones relied primarily on thick foam cushions to physically block external sound—a method known as passive isolation. While effective against high-pitched chatter, foam barriers struggle to stop low-frequency hums such as airplane engines. Active noise cancellation (ANC) solves this problem differently: tiny built-in microphones sample incoming low-frequency sound waves and instantly generate an inverted sound wave of equal amplitude. When the original noise and the inverted wave collide, they cancel each other out through destructive interference. However, because ANC circuitry takes a fraction of a millisecond to react, sudden sharp sounds like a clapping hand still slip past more easily than steady engine drones.",
+    "choices": [
+      "능동 소음 제거(ANC)는 일정하게 지속되는 저주파 엔진 소음보다 갑작스럽고 날카로운 박수 소리를 차단하는 데 상대적으로 덜 효과적이다.",
+      "두꺼운 폼 쿠션을 이용한 수동 차음 방식은 비행기 엔진 같은 저주파 소음을 완벽하게 차단한다.",
+      "ANC는 외부 소음보다 훨씬 큰 진폭의 동일 위상 음파를 쏘아 소음을 덮어 버리는 원리이다.",
+      "ANC 기술은 외부 소음을 감지하는 마이크 없이 물리적 차단재만으로 작동한다."
+    ],
+    "answer": 0,
+    "summaryExp": "마지막 문장에서 ANC 회로의 미세한 반응 지연 때문에 ‘갑작스럽고 날카로운 소리(박수 소리)가 일정한 엔진 소음보다 더 쉽게 통과한다’고 명시했으므로 ①이 정확합니다.",
+    "choiceExps": [
+      "O. 【정확한 추론·일치】 ‘sudden sharp sounds like a clapping hand still slip past more easily than steady engine drones’와 정확히 일치합니다.",
+      "X. 【본문 반대】 수동 차음은 고주파 잡담에는 효과적이나 저주파 엔진 소음 차단에는 취약(struggle to stop)합니다.",
+      "X. 【물리 원리 왜곡】 같은 진폭(equal amplitude)의 ‘반대 위상(inverted)’ 음파를 만들어 상쇄 간섭을 일으킵니다.",
+      "X. 【본문 반대】 내장 초소형 마이크(tiny built-in microphones)가 필수입니다."
+    ],
+    "theoryBox": "【과학 원리 지문 대조 정리】\n• 수동 차음(폼 쿠션): 고주파 O / 저주파(엔진) X.\n• 능동 차음(ANC: 마이크 + 반대 위상 음파): 일정한 저주파 O / 갑작스러운 날카로운 소리(반응 지연) 상대적 취약!"
+  },
+  {
+    "id": "ENG-76",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 국가직 9급 변형",
+    "difficulty": "하",
+    "unit": "어휘 · 실용 문맥 어휘",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "All visitors entering the national research facility must present valid government-issued __________ at the security desk, such as a passport or resident registration card.",
+    "choices": [
+      "recommendation",
+      "qualification",
+      "compensation",
+      "identification"
+    ],
+    "answer": 3,
+    "summaryExp": "여권이나 주민등록증처럼 정부에서 발급한 유효한 ‘신분증(identification)’을 보안 데스크에 제시해야 한다는 문맥입니다.",
+    "choiceExps": [
+      "X. 【recommendation: 추천서】 신분 증명 서류가 아닙니다.",
+      "X. 【qualification: 자격, 자격증】 출입 신원 확인 서류와 다릅니다.",
+      "X. 【compensation: 보상, 보수】 문맥과 무관합니다.",
+      "O. 【identification: 신분증, 신원 증명 서류】 ‘passport or resident registration card’의 상위어로 정확합니다."
+    ],
+    "theoryBox": "【공공·출입 실용 어휘 4선】\n• identification(신분증) / authorization(권한 부여) / verification(검증·확인) / compliance(준수)."
+  },
+  {
+    "id": "ENG-77",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 주어·동사 수일치",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "A growing number of urban planners ① argue that pedestrian-friendly streets revitalize local commerce. However, the number of municipal budgets ② allocated exclusively to sidewalk expansion ③ remain surprisingly low ④ compared with highway construction funds.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "summaryExp": "‘the number of + 복수명사’는 ‘~의 수’라는 뜻의 단수 주어이므로, ③의 복수 동사 ‘remain’을 단수 동사 ‘remains’로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【a number of + 복수동사】 ‘a growing number of ~’는 ‘점점 더 많은 ~’이라는 복수 주어이므로 ‘argue’는 옳습니다.",
+      "X. 【과거분사 수식】 예산이 배정‘되는’ 수동 관계이므로 ‘allocated’는 옳습니다.",
+      "O. 【the number of + 단수동사】 ‘the number of ~’는 단수 취급하므로 ‘remains’가 맞습니다.",
+      "X. 【분사 관용 표현】 ‘compared with(~와 비교해 볼 때)’는 옳은 표현입니다."
+    ],
+    "theoryBox": "【수일치 최다 빈출 1위 공식】\n• `a number of + 복수명사` (= many) → **복수동사**.\n• `the number of + 복수명사` (~의 수) → **단수동사**!"
+  },
+  {
+    "id": "ENG-78",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 지방직 9급 변형",
+    "difficulty": "상",
+    "unit": "어법 · 관계대명사 what vs 접속사 that",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "What distinguishes a truly effective mentor from an ordinary instructor ① is not merely the volume of knowledge ② what they possess, ③ but the patience with which they guide learners ④ through initial failures.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "② 앞에 선행사 ‘the volume of knowledge’가 이미 존재하므로, 선행사를 포함하는 관계대명사 ‘what’은 쓸 수 없고 목적격 관계대명사 ‘that(또는 which)’으로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【what절 단수 취급】 주어절 ‘What distinguishes ~’는 단수 취급하므로 ‘is’는 옳습니다.",
+      "O. 【what 선행사 불가】 ‘what = the thing which’이므로 앞에 선행사(‘the volume of knowledge’)가 있을 때는 절대 ‘what’을 쓸 수 없습니다(‘that/which’).",
+      "X. 【not A but B + 전치사+which】 ‘guide learners with patience’이므로 ‘with which’가 옳습니다.",
+      "X. 【전치사 through】 ‘실패를 헤쳐 나가도록 안내하다’의 ‘through’는 옳습니다."
+    ],
+    "theoryBox": "【관계대명사 what 절대 규칙 2가지】\n1. 앞에 선행사 명사가 절대 없어야 한다!\n2. 뒤 절은 주어 또는 목적어가 빠진 불완전한 절이어야 한다!"
+  },
+  {
+    "id": "ENG-79",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2023 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 지각·사역 및 5형식 목적격보어",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 어법상 가장 적절한 것은?",
+    "passage": "Before submitting the grant proposal, the coordinator had all financial tables thoroughly __________ by an independent accountant.",
+    "choices": [
+      "verify",
+      "verified",
+      "verifying",
+      "to verify"
+    ],
+    "answer": 1,
+    "summaryExp": "사역동사 ‘have + 목적어(all financial tables) + 목적격보어’에서 재무표는 외부 회계사에 의해 검증‘되는’ 수동 대상이므로 과거분사 ‘verified’가 맞습니다.",
+    "choiceExps": [
+      "X. 【능동 원형 오류】 재무표가 스스로 검증할 수 없으므로 동사원형은 틀렸습니다.",
+      "O. 【have + O(사물) + p.p.】 목적어와 보어가 수동 관계이고 ‘by an independent accountant’가 이어지므로 과거분사 ‘verified’가 정확합니다.",
+      "X. 【능동 분사 오류】 수동 관계이므로 현재분사는 틀렸습니다.",
+      "X. 【to부정사 오류】 사역동사 have는 to부정사를 목적격보어로 취하지 않습니다."
+    ],
+    "theoryBox": "【사역동사 have + O + 원형 vs p.p.】\n• O가 행위자(사람) → 동사원형 (`had the accountant verify the tables`).\n• O가 대상(사물) → 과거분사 (`had the tables verified by the accountant`)."
+  },
+  {
+    "id": "ENG-80",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2023 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 어휘 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Although the two witnesses gave conflicting accounts of the accident's timing, their descriptions of the driver's red coat completely __________ each other.",
+    "choices": [
+      "undermined",
+      "contradicted",
+      "corroborated",
+      "dismissed"
+    ],
+    "answer": 2,
+    "summaryExp": "‘Although(비록 ~이지만)’ 양보절에서 시각 진술은 엇갈렸으나(conflicting), 붉은 코트 묘사는 서로 ‘뒷받침·일치했다(corroborated)’는 대조 문맥입니다.",
+    "choiceExps": [
+      "X. 【undermine: 약화시키다, 훼손하다】 문맥과 반대입니다.",
+      "X. 【contradict: 모순되다, 반박하다】 양보절과 같은 방향이 되어 ‘Although’ 논리가 깨집니다.",
+      "O. 【corroborate: (증거·진술을) 확증하다, 뒷받침하다】 앞의 ‘conflicting(상충하는)’과 대조되어 정확합니다.",
+      "X. 【dismiss: 일축하다, 기각하다】 문맥과 맞지 않습니다."
+    ],
+    "theoryBox": "【‘입증하다 vs 반박하다’ 고급 어휘 쌍】\n• 입증·뒷받침: corroborate, substantiate, validate, verify.\n• 반박·약화: contradict, refute, undermine, debunk."
+  },
+  {
+    "id": "ENG-81",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2022 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 동의어",
+    "stem": "밑줄 친 단어 ‘ubiquitous’와 문맥상 의미가 가장 가까운 것은?",
+    "passage": "Once considered a luxury for corporate executives, smartphones have become so ubiquitous that public agencies now design emergency alerts primarily around mobile screens.",
+    "choices": [
+      "fragile",
+      "scarce",
+      "obsolete",
+      "omnipresent"
+    ],
+    "answer": 3,
+    "summaryExp": "한때 임원들의 사치품이었으나 이제는 공공 재난 경보의 기본 수단이 될 정도로 ‘어디에나 존재하는(ubiquitous)’ 기기가 되었다는 뜻이므로 ‘omnipresent’가 동의어입니다.",
+    "choiceExps": [
+      "X. 【fragile: 깨지기 쉬운, 취약한】 문맥과 무관합니다.",
+      "X. 【scarce: 드문, 부족한】 반의어입니다.",
+      "X. 【obsolete: 시대에 뒤떨어진, 쓸모없어진】 문맥과 반대입니다.",
+      "O. 【ubiquitous = omnipresent / pervasive】 어디에나 있는, 보편적인."
+    ],
+    "theoryBox": "【공무원 단골 ‘어디에나 있는’ 동의어】\n• ubiquitous = omnipresent = pervasive = prevalent (↔ scarce / rare)."
+  },
+  {
+    "id": "ENG-82",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2022 지방직 9급 변형",
+    "difficulty": "하",
+    "unit": "생활영어 · 관용 표현",
+    "stem": "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "A: I heard you're nervous about giving the policy presentation to the deputy superintendent tomorrow.\nB: Honestly, yes. I've rehearsed ten times, yet I still feel jittery.\nA: Don't worry—you know the data inside out. Once you get started, you'll be fine. ____________________!\nB: Thanks a lot! That really helps calm my nerves.",
+    "choices": [
+      "Call it a day",
+      "Break a leg",
+      "Beat around the bush",
+      "Spill the beans"
+    ],
+    "answer": 1,
+    "summaryExp": "내일 중요한 발표를 앞두고 긴장한 동료에게 행운을 빌어 주는 격려 표현인 ‘Break a leg!(행운을 빌어!)’가 적절합니다.",
+    "choiceExps": [
+      "X. 【Call it a day: 오늘 일은 여기서 마치다】 문맥과 다릅니다.",
+      "O. 【Break a leg: 행운을 빌어! (= Good luck!)】 공연·발표 직전 응원에 쓰는 대표 관용 표현입니다.",
+      "X. 【Beat around the bush: 변죽을 울리다, 돌려서 말하다】 격려 표현이 아닙니다.",
+      "X. 【Spill the beans: 비밀을 누설하다】 문맥과 무관합니다."
+    ],
+    "theoryBox": "【생활영어 4대 필수 이디엄】\n• Break a leg = 행운을 빌어 / Call it a day = 오늘 업무 종료.\n• Beat around the bush = 빙빙 돌려 말하다 / Spill the beans = 비밀을 털어놓다."
+  },
+  {
+    "id": "ENG-83",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "TOEIC·2026 9급 실용독해 변형",
+    "difficulty": "하",
+    "unit": "실용독해 · 일정 변경 이메일",
+    "stem": "다음 이메일의 내용과 일치하는 것은?",
+    "passage": "To: All District School Principals\nFrom: Office of School Facilities\nSubject: Rescheduled Safety Inspection — Maple Elementary\n\nPlease note that the annual fire-safety inspection originally set for Tuesday, November 3, has been moved to Thursday, November 5, at 10:00 a.m. due to a regional training conference. No additional paperwork is required prior to the visit; however, the building custodian must accompany the inspection team to unlock the rooftop mechanical room. Please confirm receipt of this email by Monday noon.",
+    "choices": [
+      "점검팀 방문 전에 학교 측은 추가 서류를 새롭게 제출해야 한다.",
+      "연례 소방 안전 점검은 기상 악화로 인해 11월 3일로 앞당겨졌다.",
+      "건물 관리인은 점검 당일 옥상 기계실 개방을 위해 점검팀과 동행해야 한다.",
+      "이메일 수신 확인은 목요일 정오까지 회신하면 된다."
+    ],
+    "answer": 2,
+    "summaryExp": "‘the building custodian must accompany the inspection team to unlock the rooftop mechanical room’과 첫 번째 선지가 정확히 일치합니다.",
+    "choiceExps": [
+      "X. 【내용 반대】 ‘No additional paperwork is required’와 반대입니다.",
+      "X. 【사유·날짜 오류】 지역 연수 컨퍼런스 때문에 11월 3일에서 11월 5일로 ‘연기’되었습니다.",
+      "O. 【세부 조건 일치】 건물 관리인의 동행 및 옥상 기계실 개방 의무가 명시되어 있습니다.",
+      "X. 【기한 오류】 수신 확인 기한은 ‘월요일 정오(Monday noon)’까지입니다."
+    ],
+    "theoryBox": "【일정 변경 이메일 3대 체크 항목】\n1. 변경 전/후 날짜(11/3 → 11/5). 2. 변경 사유(컨퍼런스). 3. 수신자 필수 행동(관리인 동행, 월요일 정오 회신)."
+  },
+  {
+    "id": "ENG-84",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "수능·7급 영어 추론형 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론(경제·행동)",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Standard economic models assume that consumers always welcome a wider assortment of options because more choices raise the odds of finding an exact match. Yet in a famous supermarket experiment, shoppers confronted with a display of 24 jam flavors stopped to taste more often than those shown only 6 flavors, but they were far less likely to actually buy a jar. When options multiply beyond a comfortable threshold, the cognitive burden of comparing every alternative and the fear of making a suboptimal pick can trigger decision paralysis. Thus, beyond a certain point, excessive choice often __________.",
+    "choices": [
+      "eliminates regret after a purchase",
+      "guarantees higher customer satisfaction",
+      "reduces the time needed for comparison",
+      "undermines motivation to choose at all"
+    ],
+    "answer": 3,
+    "summaryExp": "선택지가 너무 많으면(24종 잼) 비교 부담과 후회 두려움으로 ‘결정 마비(decision paralysis)’가 일어나 실제 구매율이 급감하므로, 일정 수준을 넘은 과도한 선택지는 ‘선택하려는 동기 자체를 약화시킨다’가 정답입니다.",
+    "choiceExps": [
+      "X. 【반대】 최선이 아닌 선택을 할지 모른다는 후회 두려움이 커집니다.",
+      "X. 【반대】 만족도가 오히려 떨어집니다.",
+      "X. 【반대】 비교의 인지적 부담과 시간이 늘어납니다.",
+      "O. 【선택의 역설 핵심 귀결】 ‘far less likely to actually buy’와 ‘decision paralysis’를 정확히 요약했습니다."
+    ],
+    "theoryBox": "【‘선택의 역설(Paradox of Choice)’ 빈출 지문】\n• 선택지 과다 → 비교 부담 + 후회 우려 → 결정 마비(decision paralysis) → 구매·행동 포기!"
+  },
+  {
+    "id": "ENG-85",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "수능·7급 영어 추론형 변형",
+    "difficulty": "상",
+    "unit": "독해 · 빈칸 추론(과학·진화)",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "For years, biologists puzzled over why certain deep-sea fish invest precious metabolic energy into producing bioluminescent light in pitch-black waters where light might alert predators. Closer observation revealed a clever trick known as counter-illumination. Looking upward from below, a predator normally spots a fish as a dark silhouette against the faint sunlight filtering down from the ocean surface. By emitting a gentle blue glow along their bellies that matches the exact brightness of the water above, these fish effectively __________.",
+    "choices": [
+      "blind nearby predators with blinding flashes of heat",
+      "erase their own shadow to blend into the background",
+      "attract larger species to migrate toward shallow reefs",
+      "increase their swimming speed in freezing currents"
+    ],
+    "answer": 1,
+    "summaryExp": "아래에서 올려다보는 포식자에게 어두운 실루엣으로 보이는 것을 막기 위해 배 쪽에서 위쪽 수면 빛과 같은 밝기의 빛을 냄으로써 ‘자기 그림자(실루엣)를 지워 배경에 녹아든다’는 원리입니다.",
+    "choiceExps": [
+      "X. 【본문 반대】 ‘gentle blue glow’이므로 눈부신 열섬광이 아닙니다.",
+      "O. 【역조명(counter-illumination) 원리】 위쪽 빛과 같은 밝기로 배를 밝혀 어두운 실루엣을 지우는 위장술을 정확히 설명했습니다.",
+      "X. 【무근거】 얕은 산호초 이동 유도는 글에 없습니다.",
+      "X. 【무근거】 수영 속도 증가는 언급되지 않았습니다."
+    ],
+    "theoryBox": "【생물 위장술 ‘역조명(Counter-illumination)’】\n• 어두운 실루엣(dark silhouette)을 없애기 위해 배(belly)에서 수면 빛과 동일한 약한 빛을 발산 → 실루엣 소거!"
+  },
+  {
+    "id": "ENG-86",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "수능·2026 9급 독해 변형",
+    "difficulty": "중",
+    "unit": "독해 · 요약문 완성",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A)와 (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Historically, maps were treated as purely objective mirrors of physical geography. Yet every mapmaker must decide what to include, what to omit, and which projection to apply when flattening a spherical Earth onto a rectangular sheet. The classic Mercator projection, for example, preserves navigation angles faithfully but dramatically inflates the visual size of high-latitude landmasses like Greenland relative to equatorial Africa. Consequently, even the most technical cartographic chart quietly reflects human priorities rather than neutral reality.\n\n[요약문] Because turning a globe into a flat map requires selective (A)__________, maps inevitably embody specific human (B)__________ rather than purely objective truth.",
+    "choices": [
+      "(A) satellites — (B) errors",
+      "(A) budgets — (B) accidents",
+      "(A) choices — (B) perspectives",
+      "(A) borders — (B) climates"
+    ],
+    "answer": 2,
+    "summaryExp": "구형 지구를 평면 지도로 옮기려면 포함·생략·투영법의 ‘선택(choices)’이 필요하므로, 지도는 순수 객관적 진실이 아니라 인간의 특정 ‘관점·우선순위(perspectives)’를 반영한다는 요약입니다.",
+    "choiceExps": [
+      "X. 【왜곡】 위성이나 단순 오류가 아니라 의도적 투영 선택을 다룹니다.",
+      "X. 【무관】 예산과 우연은 글에 없습니다.",
+      "O. 【정확한 요약 대응】 (A) ‘decide what to include, omit, projection’ → ‘selective choices’, (B) ‘reflects human priorities’ → ‘human perspectives’.",
+      "X. 【무관】 국경·기후 이야기가 아닙니다."
+    ],
+    "theoryBox": "【지도 투영법(메르카토르) 빈출 테마】\n• 메르카토르 도법: 항해 각도 보존(장점) vs 고위도(그린란드) 면적 과장(왜곡) → 지도 = 객관적 거울이 아니라 인간 선택의 산물!"
+  },
+  {
+    "id": "ENG-87",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2025 7급·9급 어법 변형",
+    "difficulty": "상",
+    "unit": "어법 · 비교구문과 대명사 that/those",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "Recent data from the national education archive show ① that the average reading comprehension score of rural sixth graders ② is now virtually indistinguishable ③ from ④ that of their metropolitan peers' scores.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "summaryExp": "비교 대상은 ‘the average reading comprehension score(단수)’이므로 ④는 ‘that of their metropolitan peers’로 써야 합니다. 뒤에 ‘peers' scores’까지 중복해 붙이면 비문이 됩니다(‘that’ 자체가 이미 ‘score’를 대신함).",
+    "choiceExps": [
+      "X. 【접속사 that】 ‘show that ~’으로 완전한 목적어절을 이끄므로 옳습니다.",
+      "X. 【단수 수일치】 핵심 주어 ‘the average reading comprehension score’가 단수이므로 ‘is’가 옳습니다.",
+      "X. 【관용 전치사】 ‘indistinguishable from(~와 구별할 수 없는)’은 옳습니다.",
+      "O. 【지시대명사 that 중복 오류】 ‘that of their metropolitan peers’라고 해야 하며, ‘that’이 이미 ‘score’를 가리키므로 뒤에 ‘'s scores’를 또 붙이면 중복 비문입니다."
+    ],
+    "theoryBox": "【비교구문 지시대명사 that / those 필수 규칙】\n• 단수 명사 반복 회피 → `that of B` (예: the score of A vs that of B).\n• 복수 명사 반복 회피 → `those of B` (예: the scores of A vs those of B).\n• `that` 뒤에 명사를 중복 기재하지 않도록 주의!"
+  },
+  {
+    "id": "ENG-88",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 7급·9급 독해 변형",
+    "difficulty": "상",
+    "unit": "독해 · 논지 추론(교육·평가)",
+    "stem": "다음 글의 필자가 강조하는 바로 가장 적절한 것은?",
+    "passage": "When a performance metric becomes the sole target of institutional rewards, it inevitably ceases to be a reliable measure—an insight known as Goodhart's Law. In education, if schools are funded or ranked strictly according to standardized test averages, administrators and teachers face intense pressure to narrow instruction to test-taking drills while sidelining inquiry, art, and civic debate. Scores may climb on paper, yet genuine intellectual growth quietly stagnates. Balanced evaluation therefore requires combining quantitative indicators with qualitative classroom observations.",
+    "choices": [
+      "굿하트의 법칙은 금융 시장에만 적용되며 학교 교육 평가와는 무관하다.",
+      "표준화 시험 평균 점수가 상승하면 학생들의 실질적 사고력도 언제나 함께 성장한다.",
+      "학교 예산 배분은 객관성 확보를 위해 오직 표준화 시험 결과에만 근거해야 한다.",
+      "단일 정량 지표에만 보상을 연동하면 본질이 왜곡되므로, 정량·정성 지표를 균형 있게 병행 평가해야 한다."
+    ],
+    "answer": 3,
+    "summaryExp": "굿하트의 법칙에 따라 표준화 시험 평균 같은 단일 정량 지표에만 보상을 걸면 시험 기술 훈련으로 교육이 왜곡되므로, 정량 지표와 정성 관찰을 결합한 균형 평가가 필요하다는 ④이 핵심입니다.",
+    "choiceExps": [
+      "X. 【본문 반대】 교육 현장에 직접 적용해 설명하고 있습니다.",
+      "X. 【본문 반대】 점수는 서류상 오르더라도 진정한 지적 성장은 정체(stagnates)된다고 했습니다.",
+      "X. 【본문 정반대】 글이 비판하는 방식입니다.",
+      "O. 【필자 주장 정확 일치】 마지막 문장(‘combining quantitative indicators with qualitative classroom observations’)과 정확히 일치합니다."
+    ],
+    "theoryBox": "【굿하트의 법칙(Goodhart's Law) 핵심】\n• ‘측정 지표가 목표 자체가 되면, 그 지표는 더 이상 좋은 측정 지표가 아니다.’\n• 해결책: 단일 정량 지표 지양 + 정성적 관찰 병행!"
+  },
+  {
+    "id": "ENG-89",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2024 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 무관한 문장",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Bilingualism was once mistakenly viewed by early twentieth-century educators as a source of cognitive confusion in young children. ① Modern neuroscience, however, has overturned that assumption by showing how actively managing two linguistic systems exercises the brain's executive control network. ② Bilingual individuals frequently outperform monolinguals on tasks requiring mental flexibility, selective attention, and rapid switching between rules. ③ In addition, international tourism has boosted the demand for hotel translation apps across major European capitals. ④ Longitudinal studies even suggest that lifelong bilingualism may delay the clinical onset of age-related cognitive decline by several years.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "summaryExp": "이중언어 사용이 인간의 뇌 실행 기능과 인지적 유연성·노화 지연에 미치는 긍정적 효과를 다루는 글인데, ③은 국제 관광과 호텔 번역 앱 수요를 언급해 흐름에서 이탈했습니다.",
+    "choiceExps": [
+      "X. 【반전 제시】 과거의 오해를 뒤집는 현대 신경과학의 발견을 제시합니다.",
+      "X. 【인지적 이점 1】 정신적 유연성·선택적 주의력 우위를 설명합니다.",
+      "O. 【흐름 이탈】 관광업과 호텔 번역 앱 수요는 이중언어의 뇌·인지적 효과와 무관합니다.",
+      "X. 【인지적 이점 2】 노화 관련 인지 저하 지연이라는 추가 이점을 제시합니다."
+    ],
+    "theoryBox": "【무관한 문장 ‘단어 연상 함정’ 주의】\n• 글 주제가 ‘이중언어(bilingualism)의 인지적 이점’일 때, ‘번역(translation) 앱’처럼 언어 단어만 겹치고 주제가 다른 문장이 단골 오답입니다!"
+  },
+  {
+    "id": "ENG-90",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2023 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 글의 순서",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Ancient Roman concrete structures such as marine breakwaters have survived intact for two millennia despite constant pounding by saltwater waves.\n\n(A) When microscopic cracks eventually form in the concrete, rainwater seeping inside dissolves these lime clasts and recrystallizes calcium carbonate, automatically sealing the fissures.\n(B) Modern Portland cement, by contrast, typically begins to corrode and crumble within a few decades under similar coastal conditions.\n(C) Materials scientists recently discovered that the secret to Roman durability lies in tiny white lime clasts left deliberately undissolved during high-temperature mixing.",
+    "choices": [
+      "(C) - (B) - (A)",
+      "(B) - (C) - (A)",
+      "(B) - (A) - (C)",
+      "(A) - (C) - (B)"
+    ],
+    "answer": 1,
+    "summaryExp": "로마 콘크리트의 2천년 내구성 제시 → (B) 현대 시멘트와 대조(‘by contrast’) → (C) 로마 내구성의 비밀인 석회 덩어리(‘lime clasts’) 발견 → (A) ‘these lime clasts’의 자가 치유 메커니즘 설명 순인 (B)-(C)-(A)가 정확합니다.",
+    "choiceExps": [
+      "X. 【흐름 어색】 (C)에서 비밀을 밝히다가 갑자기 (B) 현대 시멘트 대조가 끼어들면 (C)와 (A)의 ‘lime clasts’ 연결이 끊어집니다.",
+      "O. 【대조(B) → 비밀 발견(C) → 작동 원리(A)】 (C)의 ‘tiny white lime clasts’를 (A)의 ‘these lime clasts’가 바로 받는 구조가 완벽합니다.",
+      "X. 【선행사 부재】 (A)의 ‘these lime clasts’가 (C)보다 먼저 나올 수 없습니다.",
+      "X. 【선행사 부재】 (A)로 시작할 수 없습니다."
+    ],
+    "theoryBox": "【과학 비문학 순서 3단 고리】\n• 주어진 글(고대 현상) → (B) 현대와 대조(`by contrast`) → (C) 원인 물질(`lime clasts`) → (A) `these lime clasts`의 작동 원리!"
+  },
+  {
+    "id": "ENG-91",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2023 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 어휘 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Because the new grant requires strict financial transparency, every participating school must keep __________ records of how each dollar is spent.",
+    "choices": [
+      "arbitrary",
+      "negligent",
+      "meticulous",
+      "superficial"
+    ],
+    "answer": 2,
+    "summaryExp": "엄격한 재정 투명성(strict financial transparency)을 요구하므로, 모든 참여 학교는 지출 내역에 대해 ‘꼼꼼하고 세밀한(meticulous)’ 기록을 유지해야 합니다.",
+    "choiceExps": [
+      "X. 【arbitrary: 임의적인, 제멋대로의】 투명성 기준에 어긋납니다.",
+      "X. 【negligent: 태만한, 부주의한】 정반대입니다.",
+      "O. 【meticulous: 꼼꼼한, 세심한, 철두철미한】 엄격한 재정 투명성 요구에 정확히 맞습니다.",
+      "X. 【superficial: 피상적인, 대충의】 문맥과 반대입니다."
+    ],
+    "theoryBox": "【공직·감사 지문 필수 형용사】\n• meticulous / thorough / rigorous(꼼꼼하고 철저한) ↔ negligent / sloppy / superficial(태만하고 피상적인)."
+  },
+  {
+    "id": "ENG-92",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2022 국가직 9급 변형",
+    "difficulty": "중",
+    "unit": "독해 · 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In group brainstorming sessions, teams often assume that vocal extroverts generate the most original ideas. Research in organizational psychology, however, reveals that open group discussion frequently suffers from 'production blocking': while one loud participant dominates the floor, quieter members forget or self-censor unconventional suggestions. Asking individuals to write down ideas silently on their own before sharing them aloud consistently produces more diverse and creative solutions because it __________.",
+    "choices": [
+      "reduces the total number of ideas teams must review",
+      "eliminates the need for any subsequent group evaluation",
+      "forces introverted employees to speak faster than extroverts",
+      "prevents dominant voices from overshadowing independent thinking"
+    ],
+    "answer": 3,
+    "summaryExp": "사전 침묵 개인 작성(브레인라이팅)은 목소리 큰 사람이 발언권을 독점해 조용한 구성원의 독창적 아이디어를 억누르는 현상을 막아 주기 때문에 더 창의적인 해결책을 낳습니다.",
+    "choiceExps": [
+      "X. 【반대】 더 다양하고 많은 아이디어를 이끌어 냅니다.",
+      "X. 【본문 왜곡】 공유 전 작성(before sharing them aloud)이지 집단 평가를 없애는 것이 아닙니다.",
+      "X. 【무근거】 말하기 속도와 무관합니다.",
+      "O. 【원인 해결 정확 일치】 ‘one loud participant dominates ~ quieter members self-censor’라는 문제를 정확히 해결하는 이유입니다."
+    ],
+    "theoryBox": "【문제-해결 지문 빈칸 공식】\n• 문제(`production blocking`: 소수 독점 → 다수 자기검열) → 해결책(사전 개별 작성) → 이유 빈칸 = ‘문제의 원인을 차단한다’!"
+  },
+  {
+    "id": "ENG-93",
+    "subject": "영어",
+    "type": "기출변형",
+    "source": "2022 지방직 9급 변형",
+    "difficulty": "중",
+    "unit": "어법 · 자동사 vs 타동사 구별",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "During yesterday's regional budget hearing, committee members ① discussed about the rising cost of school bus operations, ② raised several practical alternatives, and ③ reached a consensus ④ to expand fuel subsidies next semester.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 0,
+    "summaryExp": "‘discuss’는 전치사 없이 바로 목적어를 취하는 완전타동사이므로, ① ‘discussed about’에서 전치사 ‘about’을 삭제하고 ‘discussed’로 고쳐야 합니다.",
+    "choiceExps": [
+      "O. 【타동사 discuss 전치사 금지】 ‘discuss + 목적어’가 원칙이며 ‘discuss about’은 공무원 어법 최빈출 오답입니다.",
+      "X. 【타동사 raise】 목적어(‘several practical alternatives’)를 취하므로 타동사 ‘raised’는 옳습니다.",
+      "X. 【타동사 reach】 ‘reach a consensus(합의에 도달하다)’는 전치사 없이 쓰는 옳은 표현입니다.",
+      "X. 【to부정사 수식】 ‘consensus to expand’는 옳습니다."
+    ],
+    "theoryBox": "【전치사 붙이면 틀리는 7대 완전타동사 (1순위 암기)】\n• discuss (about X), enter (into X: 장소), marry (with X), mention (about X), approach (to X), resemble (with X), reach (at X)."
+  },
+  {
+    "id": "ENG-94",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "실용독해 · 공문 안내문 일치",
+    "stem": "다음 교육청 장학금 신청 안내문의 내용과 일치하는 것은?",
+    "passage": "2027 Provincial Future Educator Scholarship\nEligibility: Full-time undergraduate juniors or seniors majoring in education with a cumulative GPA of 3.5 or higher.\nAward Amount: ₩2,000,000 per semester (renewable for up to 2 semesters if GPA remains above 3.3).\nApplication Deadline: March 15, 2027, at 5:00 p.m. Late or incomplete packets will not be reviewed.\nRequired Documents: Online application form, official transcript, and one faculty recommendation letter sent directly by the professor to grants@prov-edu.go.kr.",
+    "choices": [
+      "교수 추천서는 지원자가 아니라 교수가 직접 지정 이메일로 발송해야 한다.",
+      "대학교 1·2학년 교육학 전공자도 학점이 3.5 이상이면 지원할 수 있다.",
+      "장학금을 갱신하려면 직전 학기 평점이 반드시 3.5 이상을 유지해야 한다.",
+      "마감 기한을 넘긴 서류라도 사유서를 첨부하면 심사를 받을 수 있다."
+    ],
+    "answer": 0,
+    "summaryExp": "‘one faculty recommendation letter sent directly by the professor to grants@prov-edu.go.kr’와 첫 번째 선지가 정확히 일치합니다.",
+    "choiceExps": [
+      "O. 【제출 주체 정확 일치】 추천서는 교수가 직접 이메일로 보내야 합니다.",
+      "X. 【대상 오류】 3·4학년(juniors or seniors)만 지원 가능합니다.",
+      "X. 【기준 점수 오류】 지원 기준은 3.5 이상이지만 갱신 기준은 3.3 초과(above 3.3)입니다.",
+      "X. 【내용 반대】 지각·미비 서류는 심사하지 않는다(will not be reviewed)고 명시했습니다."
+    ],
+    "theoryBox": "【장학금·채용 공고 필수 영단어】\n• freshman(1학년) / sophomore(2학년) / junior(3학년) / senior(4학년).\n• cumulative GPA(누적 평점) / official transcript(공식 성적증명서)."
+  },
+  {
+    "id": "ENG-95",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "어법 · 분사구문·관계사 종합",
+    "stem": "밑줄 친 ①~④ 중 어법상 옳지 않은 것은?",
+    "passage": "① Located along the eastern coastline, the marine research center houses over forty aquariums, ② most of them ③ are powered by solar panels ④ installed on the roof.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "summaryExp": "앞 절(‘the marine research center houses...’)과 뒤 절(‘___ are powered...’)을 연결하는 접속사가 없으므로 ② ‘most of them’을 관계대명사 ‘most of which’로 고쳐야 합니다.",
+    "choiceExps": [
+      "X. 【수동 분사구문】 센터가 위치해 있는 상태이므로 ‘Located’는 옳습니다.",
+      "O. 【접속사 부재 → 관계대명사 필수】 두 개의 정동사 절(‘houses’, ‘are powered’)을 콤마만으로 연결할 수 없으므로 ‘and most of them’ 또는 ‘most of which’가 되어야 합니다.",
+      "X. 【수일치】 복수 선행사 ‘forty aquariums’의 대부분이므로 복수동사 ‘are powered’는 옳습니다.",
+      "X. 【과거분사 수식】 지붕에 설치된 패널이므로 ‘installed’는 옳습니다."
+    ],
+    "theoryBox": "【콤마 + 수량표현 + of them vs of which 1초 판별】\n• 앞에 `and`가 있다 → `and most of them`.\n• 앞에 `and`가 없고 콤마(,)만 있다 → `most of which` (사람이면 `most of whom`)!"
+  },
+  {
+    "id": "ENG-96",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "독해 · 주제 추론",
+    "stem": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "When cities replace asphalt parking lots with permeable pavements and rain gardens—a design approach known as 'sponge cities'—stormwater no longer rushes instantly into overloaded underground sewers. Instead, porous surfaces absorb rainfall on site, filtering pollutants naturally through soil layers before replenishing local groundwater reserves. During subsequent dry spells, the stored moisture can even be pumped back up to irrigate street trees and parks, turning flood hazards into a valuable municipal resource.",
+    "choices": [
+      "how 'sponge city' infrastructure absorbs stormwater and reuses it sustainably",
+      "reasons why underground sewer pipes are cheaper than rain gardens",
+      "negative impacts of porous pavements on urban street trees",
+      "historical origins of asphalt paving in ancient cities"
+    ],
+    "answer": 0,
+    "summaryExp": "‘스펀지 도시’ 설계가 투수성 포장과 빗물 정원을 통해 빗물을 흡수·정화·저장하고 가뭄 때 재활용하는 지속 가능한 원리를 설명하는 글입니다.",
+    "choiceExps": [
+      "O. 【주제 정확 일치】 스펀지 도시 인프라의 빗물 흡수 및 지속 가능한 재활용 방식을 정확히 포괄합니다.",
+      "X. 【무근거】 하수관과의 비용 비교는 없습니다.",
+      "X. 【본문 반대】 가로수 관개에 도움을 줍니다.",
+      "X. 【무근거】 아스팔트 역사는 글에 없습니다."
+    ],
+    "theoryBox": "【신개념 용어(‘sponge cities’) 지문 주제 찾기】\n• 따옴표로 강조된 핵심 신개념(`sponge cities`)이 제목·주제 선지에 포함되는 경우가 80% 이상입니다!"
+  },
+  {
+    "id": "ENG-97",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "독해 · 함축 의미 추론",
+    "stem": "밑줄 친 ‘treating the symptom while feeding the root’가 다음 글에서 의미하는 바로 가장 적절한 것은?",
+    "passage": "Whenever urban highways grow congested, city governments often rush to add extra traffic lanes. Yet urban transportation studies repeatedly document a phenomenon called 'induced demand': widening a road temporarily eases traffic, which immediately encourages more commuters to switch from public transit back to private cars. Within a few years, the expanded highway is just as gridlocked as before—only now with even more vehicles emitting carbon. Relying solely on road widening is therefore treating the symptom while feeding the root.",
+    "choices": [
+      "offering a temporary fix for traffic congestion that ultimately encourages even more car usage",
+      "investing heavily in subway expansion to permanently eliminate urban air pollution",
+      "repairing damaged highway asphalt while lowering toll fees for electric vehicles",
+      "banning private cars in downtown districts during peak commuting hours"
+    ],
+    "answer": 0,
+    "summaryExp": "도로 확장은 일시적으로 정체(증상)만 완화하는 듯 보이지만 오히려 자가용 이용(근본 원인)을 더 부추겨 결국 더 심한 정체를 낳는다는 ‘유발 수요(induced demand)’ 현상을 비유한 표현입니다.",
+    "choiceExps": [
+      "O. 【비유 정확 해독】 일시적 완화(treating the symptom)가 오히려 더 많은 자가용 유입(feeding the root)을 유발한다는 논지와 완벽히 일치합니다.",
+      "X. 【정반대】 지하철 투자가 아니라 도로 확장만 의존하는 정책을 비판합니다.",
+      "X. 【무근거】 전기차 통행료 이야기는 없습니다.",
+      "X. 【무근거】 도심 승용차 통행 금지는 언급되지 않았습니다."
+    ],
+    "theoryBox": "【도시교통학 단골 개념: 유발 수요(Induced Demand)】\n• 도로 확장 → 일시적 정체 완화 → 대중교통 이탈·자가용 증가 → 원점보다 더 심한 정체!"
+  },
+  {
+    "id": "ENG-98",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "어휘 · 문맥 어휘 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Rather than issuing a single rigid directive from headquarters, the superintendent gave local principals the __________ to tailor after-school programs to their neighborhood's needs.",
+    "choices": [
+      "discretion",
+      "obligation",
+      "prohibition",
+      "hesitation"
+    ],
+    "answer": 0,
+    "summaryExp": "본청의 경직된 단일 지시 대신, 지역 학교장들이 지역 수요에 맞게 방과후 프로그램을 조정할 수 있는 ‘재량권(discretion)’을 부여했다는 문맥입니다.",
+    "choiceExps": [
+      "O. 【discretion: 재량(권), 자유 판단】 ‘rigid directive’와 대조되며 ‘tailor ~ to neighborhood's needs’와 정확히 호응합니다.",
+      "X. 【obligation: 의무】 경직된 강제에 가까워 대조 논리와 맞지 않습니다.",
+      "X. 【prohibition: 금지】 정반대입니다.",
+      "X. 【hesitation: 망설임】 문맥과 무관합니다."
+    ],
+    "theoryBox": "【교육행정직 필수 영단어 ‘discretion’】\n• discretion = ① 재량권(administrative discretion: 행정재량) ② 신중함.\n• rigid directive(경직된 지시) ↔ discretion / autonomy(재량·자율성)."
+  },
+  {
+    "id": "ENG-99",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "중",
+    "unit": "생활영어 · 민원 응대 대화",
+    "stem": "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Citizen: Excuse me, I submitted my school transfer request online last week, but I haven't received a confirmation text yet.\nOfficer: I'm sorry for the delay. Let me look up your file right away. _______________________________?\nCitizen: Sure, it's 2027-0418, and my name is Minjun Seo.\nOfficer: Thank you. Ah, I see it here—your request was approved this morning, and the notice is scheduled to go out at 3 p.m.",
+    "choices": [
+      "Could I have your application reference number and full name",
+      "Would you like to fill out a brand-new paper form instead",
+      "Why didn't you visit the school office in person last week",
+      "Have you already paid the transfer fee at the bank"
+    ],
+    "answer": 0,
+    "summaryExp": "민원인이 바로 ‘2027-0418’이라는 접수 번호와 이름(‘Minjun Seo’)을 답하고 있으므로, 접수 번호와 성함을 묻는 질문이 들어가야 합니다.",
+    "choiceExps": [
+      "O. 【접수 번호·성명 확인】 민원인의 응답(‘2027-0418, Minjun Seo’)과 1:1로 정확히 대응합니다.",
+      "X. 【문맥 불일치】 이미 접수된 파일을 조회하려는 상황입니다.",
+      "X. 【불친절·무관】 민원 응대 응답과 연결되지 않습니다.",
+      "X. 【무근거】 은행 수수료 납부 여부는 응답과 맞지 않습니다."
+    ],
+    "theoryBox": "【공공 민원 응대 핵심 표현】\n• look up your file(서류/기록을 조회하다) / reference number(접수 번호) / confirmation text(확인 문자)."
+  },
+  {
+    "id": "ENG-100",
+    "subject": "영어",
+    "type": "예상문제",
+    "source": "10년차 강사 예상 · 2027 출제유력",
+    "difficulty": "상",
+    "unit": "독해 · 고난도 빈칸 추론",
+    "stem": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "We often assume that memory works like a digital video camera, faithfully recording events and replaying them unchanged whenever we press 'play.' Neuroscientists, however, have demonstrated that recollection is far closer to a live reconstruction than to an archival playback. Every time we retrieve a past episode, our brain temporarily renders the memory trace malleable, quietly blending present emotions, subsequent knowledge, and subtle cues from conversation partners into the recalled scene. Consequently, the vividness or confidence with which a person recalls a memory is ______________________________.",
+    "choices": [
+      "no reliable guarantee of its factual accuracy",
+      "direct proof that the event occurred recently",
+      "determined solely by the age of the witness",
+      "impossible to measure in laboratory settings"
+    ],
+    "answer": 0,
+    "summaryExp": "기억은 고정 녹화가 아니라 인출할 때마다 현재 감정·후속 지식·타인의 단서가 섞이는 재구성 과정이므로, 기억의 생생함이나 확신은 ‘사실적 정확성을 보장해 주지 못한다’가 결론입니다.",
+    "choiceExps": [
+      "O. 【논리적 귀결 적중】 기억이 인출 시마다 변형·재구성되므로, 아무리 생생하고 확신에 차 있더라도 사실 정확도의 신뢰할 만한 보장이 될 수 없습니다.",
+      "X. 【무근거】 사건의 최근성 증명이 아닙니다.",
+      "X. 【극단적 오류】 증인의 연령만으로 결정된다는 내용은 없습니다.",
+      "X. 【본문 반대】 신경과학자들이 실험을 통해 이미 입증했다고 했습니다."
+    ],
+    "theoryBox": "【인지심리학 ‘기억의 재구성(Reconstructive Memory)’ 핵심】\n• 기억 ≠ 비디오카메라 녹화 / 기억 = 인출할 때마다 현재 정보로 재구성(malleable)!\n• 핵심 결론: 기억의 생생함(vividness) ≠ 사실적 정확성(accuracy)!"
+  }
+]
